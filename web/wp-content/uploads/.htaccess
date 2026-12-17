@@ -1,0 +1,4 @@
+# En la carpeta de imágenes nunca se ejecuta PHP
+<FilesMatch "\.(php|phtml|php[0-9]|phar|pht)$">
+  Require all denied
+</FilesMatch>
