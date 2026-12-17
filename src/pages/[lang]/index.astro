@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import Icon from '../../components/Icon.astro';
 import Gallery from '../../components/Gallery.astro';
+import BookingWidget from '../../components/BookingWidget.astro';
 import content from '../../content/content.json';
 import { company, languages, url, useTranslations, type Lang } from '../../i18n/ui';
 
@@ -25,13 +26,18 @@ const rooms = c.plan.floors.flatMap((f) => f.rooms).filter((r) => /^[1-6]\./.tes
     </div>
   </section>
 
+  <!-- Motor de reservas -->
+  <section class="mx-auto max-w-4xl px-4 pt-6">
+    <BookingWidget lang={lang} />
+  </section>
+
   <!-- Presentación -->
   <section class="mx-auto grid max-w-6xl items-center gap-12 px-4 py-16 lg:grid-cols-[1.1fr_1fr]">
     <div>
       <div class="rich text-lg" set:html={c.home.intro} />
       <p class="mt-2 text-sm font-semibold text-olive">{t('home.features')}</p>
       <div class="mt-8 flex flex-wrap gap-3">
-        <a href={url(lang, 'contact')} class="rounded-full bg-olive px-6 py-3 font-semibold text-white hover:bg-olive-dark">{t('cta.book')}</a>
+        <a href="#reserva" class="rounded-full bg-olive px-6 py-3 font-semibold text-white hover:bg-olive-dark">{t('cta.book')}</a>
         <a href={url(lang, 'plan')} class="rounded-full border border-olive px-6 py-3 font-semibold text-olive hover:bg-olive hover:text-white">{t('cta.rooms')}</a>
       </div>
     </div>

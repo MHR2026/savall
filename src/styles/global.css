@@ -31,3 +31,30 @@ h1, h2, h3 { @apply font-serif; }
 .prose p, .prose li { @apply mb-4 leading-relaxed text-ink/80; }
 .prose a { @apply text-olive underline; }
 .prose { overflow-wrap: anywhere; }
+
+/* Motor de reservas de Octorate, con los colores de la web */
+.octorate-widget .octobooktitle { display: none !important; }
+.octorate-widget form { display: grid !important; grid-template-columns: 1fr 1fr; gap: 14px; align-items: end; }
+.octorate-widget form > div { float: none !important; width: auto !important; margin: 0 !important; padding: 0 !important; }
+.octorate-widget .octorate-tooltip { grid-column: 1 / -1; display: none; }
+.octorate-widget label { display: block; margin: 0 0 4px !important; font-family: var(--font-sans); font-size: .8rem !important; font-weight: 600; color: rgb(45 42 32 / .8) !important; text-transform: none !important; }
+.octorate-widget .textdate, .octorate-widget select {
+  display: flex !important; align-items: center; width: 100% !important; min-height: 50px; box-sizing: border-box;
+  border: 1px solid var(--color-line) !important; border-radius: .6rem !important; background: #fff !important; box-shadow: none !important;
+  padding: 6px 12px !important; font-family: var(--font-sans) !important; font-size: 1rem !important; color: var(--color-ink) !important; cursor: pointer;
+}
+.octorate-widget .textdate > div, .octorate-widget .textdate table { width: 100%; }
+.octorate-widget .textdate .fa { color: var(--color-khaki) !important; }
+.octorate-widget .octobooksubmit #submitLabel { display: none !important; }
+.octorate-widget input[type="submit"] {
+  width: 100% !important; min-height: 50px; border: 0 !important; border-radius: 9999px !important; background: var(--color-olive) !important;
+  color: #fff !important; font-family: var(--font-sans) !important; font-weight: 600 !important; font-size: 1rem !important; cursor: pointer; box-shadow: none !important;
+}
+.octorate-widget input[type="submit"]:hover { background: var(--color-olive-dark) !important; }
+@media (min-width: 768px) { .octorate-widget form { grid-template-columns: 1fr 1fr .8fr 1fr; } }
+.octorate-widget .textdate > div, .octorate-widget .textdate table, .octorate-widget .textdate td { background: transparent !important; border: 0 !important; box-shadow: none !important; padding: 0 !important; margin: 0 !important; }
+.octorate-widget .textdate td.day { width: 1.6rem; color: var(--color-olive-dark) !important; font-weight: 700; font-size: 1.15rem !important; }
+.octorate-widget .textdate .month, .octorate-widget .textdate .year, .octorate-widget .textdate .weekday { font-size: .8rem !important; color: rgb(45 42 32 / .7) !important; }
+.octorate-widget .octobookpax > div { width: 100%; }
+.octorate-widget .textdate, .octorate-widget select, .octorate-widget input[type="submit"] { min-height: 64px !important; }
+.octorate-widget .textdate td { text-align: left !important; }

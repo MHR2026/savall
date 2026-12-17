@@ -26,6 +26,7 @@ npm run build    # genera la web a dist/
 | Textos de la casa, apartaments i com arribar | `src/content/content.json` (extrets de la web antiga) |
 | Fotos | `public/images/` · llista de la galeria a `gallery` de `content.json` |
 | Avís legal, privacitat i galetes | `src/content/legal.ts` |
+| Motor de reserves (Octorate) | `src/components/BookingWidget.astro` (portada i contacte) |
 | Formulari de contacte (PHP) | `public/api/contacto.php` → envia a `info@savalldesonmacia.com` |
 | Redireccions de les adreces antigues, https, bloqueig de `wp-admin` | `public/.htaccess` |
 

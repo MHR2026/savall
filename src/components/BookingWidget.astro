@@ -1,0 +1,25 @@
+---
+// Motor de reservas de Octorate: buscador de fechas que abre la página de resultados de Octorate.
+import { useTranslations, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+---
+<div id="reserva" class="scroll-mt-28 rounded-2xl bg-white p-6 shadow-sm ring-1 ring-line sm:p-8">
+  <h2 class="font-serif text-2xl text-olive-dark">{t('booking.title')}</h2>
+  <p class="mt-1 text-sm text-ink/70">{t('booking.text')}</p>
+  <div class="octorate-widget mt-5">
+    <script is:inline type="text/javascript" src="https://resx.octorate.com/octobook/resources/widget/js/form.js" data-sitekey="13782a117ea183146c6007cd4cebbfc3" data-lang={lang}></script>
+  </div>
+</div>
+<script is:inline>
+  // Octorate carga el buscador al terminar la página; dejamos «2 adultos» por defecto en lugar de 0.
+  window.addEventListener('load', () => {
+    let tries = 0;
+    const t = setInterval(() => {
+      const sel = document.querySelectorAll('.octorate-widget select[name="pax"]');
+      sel.forEach((s) => { if (s.value === '0' && s.querySelector('option[value="2"]')) s.value = '2'; });
+      if (sel.length || ++tries > 40) clearInterval(t);
+    }, 250);
+  });
+</script>

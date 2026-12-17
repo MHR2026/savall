@@ -4,6 +4,7 @@ import Base from '../../layouts/Base.astro';
 import Icon from '../../components/Icon.astro';
 import Gallery from '../../components/Gallery.astro';
 import MapBox from '../../components/MapBox.astro';
+import BookingWidget from '../../components/BookingWidget.astro';
 import content from '../../content/content.json';
 import { legal } from '../../content/legal';
 import { company, languages, routes, url, useTranslations, type Lang, type Page } from '../../i18n/ui';
@@ -54,7 +55,7 @@ const titles: Record<Page | 'thanks', string> = {
       ))}
       <div class="mt-14 rounded-2xl bg-olive p-8 text-white sm:flex sm:items-center sm:justify-between">
         <p class="font-serif text-2xl">{t('cta.book')}</p>
-        <a href={url(lang, 'contact')} class="mt-4 inline-block rounded-full bg-white px-6 py-3 font-semibold text-olive sm:mt-0">{t('nav.contact')} →</a>
+        <a href={`${url(lang, 'home')}#reserva`} class="mt-4 inline-block rounded-full bg-white px-6 py-3 font-semibold text-olive sm:mt-0">{t('cta.book')} →</a>
       </div>
     </section>
   )}
@@ -91,6 +92,8 @@ const titles: Record<Page | 'thanks', string> = {
           <div class="flex gap-3"><Icon name="mail" class="h-6 w-6 shrink-0 text-khaki" /><dd><a class="break-all hover:text-olive" href={`mailto:${company.email}`}>{company.email}</a></dd></div>
         </dl>
       </div>
+      <div class="space-y-8">
+      <BookingWidget lang={lang} />
       <div id="formulario" class="scroll-mt-28 rounded-2xl bg-white p-6 shadow-sm ring-1 ring-line sm:p-10">
         <p id="form-error" hidden class="mb-6 rounded-lg bg-red-50 px-4 py-3 text-sm text-red-700">{t('form.error')} <a class="underline" href={`mailto:${company.email}`}>{company.email}</a></p>
         <form action="/api/contacto.php" method="post" class="grid gap-5 sm:grid-cols-2">
@@ -109,6 +112,7 @@ const titles: Record<Page | 'thanks', string> = {
           </label>
           <button type="submit" class="rounded-full bg-olive px-7 py-3 font-semibold text-white hover:bg-olive-dark sm:col-span-2 sm:justify-self-start">{t('form.send')}</button>
         </form>
+      </div>
       </div>
       <script>
         if (new URLSearchParams(location.search).has('error')) document.getElementById('form-error')!.hidden = false;
