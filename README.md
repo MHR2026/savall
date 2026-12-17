@@ -21,7 +21,7 @@ npm run build    # genera la web a dist/
 
 | Què | On |
 | --- | --- |
-| Dades de contacte (adreça, telèfons, correu) | `company` a `src/i18n/ui.ts` |
+| Dades de contacte i titular (MHR Hotels SL, CIF, adreça, telèfon, correu) | `company` a `src/i18n/ui.ts` |
 | Textos generals (menú, botons, formulari) en CA / ES / EN / DE | `src/i18n/ui.ts` |
 | Textos de la casa, apartaments i com arribar | `src/content/content.json` (extrets de la web antiga) |
 | Fotos | `public/images/` · llista de la galeria a `gallery` de `content.json` |

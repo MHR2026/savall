@@ -22,7 +22,7 @@ const schema = {
   url: `${site}/${lang}/`,
   image: `${site}/images/06-dsc0507-b.webp`,
   email: company.email,
-  telephone: ['+34971554279', '+34676855122'],
+  telephone: '+34971824914',
   address: { '@type': 'PostalAddress', streetAddress: company.address[0], postalCode: '07509', addressLocality: 'Son Macià', addressRegion: 'Illes Balears', addressCountry: 'ES' },
   amenityFeature: [{ '@type': 'LocationFeatureSpecification', name: 'Piscina', value: true }],
 };
@@ -83,12 +83,11 @@ const schema = {
           <p class="mt-2 text-sm">{t('tagline')}</p>
         </div>
         <div class="space-y-1 text-sm">
-          <p class="font-semibold text-white">{company.family}</p>
+          <p class="font-semibold text-white">{company.owner.name}</p>
           {company.address.map((l) => <p>{l}</p>)}
         </div>
         <div class="space-y-1 text-sm">
           <p>{t('contact.phone')}: <a class="hover:text-white" href={company.phone.href}>{company.phone.label}</a></p>
-          <p>{t('contact.mobile')}: <a class="hover:text-white" href={company.mobile.href}>{company.mobile.label}</a></p>
           <p><a class="break-all hover:text-white" href={`mailto:${company.email}`}>{company.email}</a></p>
           <p class="pt-3"><a class="underline hover:text-white" href={url(lang, 'legal')}>{t('footer.legal')}</a></p>
         </div>

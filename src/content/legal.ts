@@ -1,7 +1,7 @@
 // Aviso legal, privacidad y cookies (HTML por idioma). Los datos del titular vienen de `company`.
 import { company } from '../i18n/ui';
 
-const titular = `${company.name} · ${company.family}<br />${company.address.join(', ')}<br />Tel. ${company.phone.label} · <a href="mailto:${company.email}">${company.email}</a>`;
+const titular = `${company.owner.name} · CIF ${company.owner.cif}<br />Establiment / Establecimiento / Property: ${company.name}, ${company.address.join(', ')}<br />Tel. ${company.phone.label} · <a href="mailto:${company.email}">${company.email}</a>`;
 const mail = `<a href="mailto:${company.email}">${company.email}</a>`;
 const aepd = '<a href="https://www.aepd.es" target="_blank" rel="noopener">www.aepd.es</a>';
 const gcookies = 'https://policies.google.com/technologies/cookies';

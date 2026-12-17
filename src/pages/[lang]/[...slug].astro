@@ -84,16 +84,10 @@ const titles: Record<Page | 'thanks', string> = {
     <section class="mx-auto grid max-w-6xl gap-12 px-4 pt-6 lg:grid-cols-[1fr_1.2fr]">
       <div>
         <p class="text-lg text-ink/75">{t('contact.text')}</p>
-        <div class="mt-8 flex items-center gap-5">
-          <img src="/images/familia.webp" alt={company.family} width="300" height="300" class="h-28 w-28 rounded-full object-cover ring-4 ring-white" />
-          <div>
-            <p class="font-serif text-xl text-olive-dark">{company.family}</p>
-            <p class="italic text-ink/70">{company.owners}</p>
-          </div>
-        </div>
+        <p class="mt-8 font-serif text-xl text-olive-dark">{company.owner.name}</p>
         <dl class="mt-8 space-y-4">
           <div class="flex gap-3"><Icon name="pin" class="h-6 w-6 shrink-0 text-khaki" /><dd>{company.address.map((l) => <>{l}<br /></>)}</dd></div>
-          <div class="flex gap-3"><Icon name="phone" class="h-6 w-6 shrink-0 text-khaki" /><dd>{t('contact.phone')}: <a class="font-semibold hover:text-olive" href={company.phone.href}>{company.phone.label}</a><br />{t('contact.mobile')}: <a class="font-semibold hover:text-olive" href={company.mobile.href}>{company.mobile.label}</a></dd></div>
+          <div class="flex gap-3"><Icon name="phone" class="h-6 w-6 shrink-0 text-khaki" /><dd>{t('contact.phone')}: <a class="font-semibold hover:text-olive" href={company.phone.href}>{company.phone.label}</a></dd></div>
           <div class="flex gap-3"><Icon name="mail" class="h-6 w-6 shrink-0 text-khaki" /><dd><a class="break-all hover:text-olive" href={`mailto:${company.email}`}>{company.email}</a></dd></div>
         </dl>
       </div>

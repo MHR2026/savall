@@ -6,11 +6,10 @@ export type Lang = keyof typeof languages;
 
 export const company = {
   name: 'Sa Vall de Son Macià',
-  family: 'Família Pasqual Duran',
-  owners: 'Llorenç Pasqual & Teresa Duran',
+  // Titular i gestor de la web
+  owner: { name: 'MHR Hotels SL', cif: 'B06845960' },
   address: ['Rural, bústia 77', '07509 Son Macià', 'Illes Balears'],
-  phone: { label: '971 55 42 79', href: 'tel:+34971554279' },
-  mobile: { label: '676 855 122', href: 'tel:+34676855122' },
+  phone: { label: '+34 971 824 914', href: 'tel:+34971824914' },
   email: 'info@savalldesonmacia.com',
 };
 
@@ -44,7 +43,7 @@ const ca = {
   'home.rooms.title': 'Els apartaments',
   'home.rooms.text': 'Antigues quadres i graners de la possessió convertits en apartaments amb bigues de fusta i pedra vista.',
   'home.gallery.title': 'Sa Vall en imatges',
-  'plan.intro': 'Sa Vall té sis apartaments repartits entre la planta baixa i la planta pis, a més de la casa de la família i la porxada on servim el berenar.',
+  'plan.intro': 'Sa Vall té sis apartaments repartits entre la planta baixa i la planta pis, a més de la casa principal, amb la recepció, i la porxada rodona, el menjador comú.',
   'plan.floorplan': 'Plànol',
   'gallery.hint': 'Pitja una foto per veure-la més gran.',
   'gallery.close': 'Tancar',
@@ -93,7 +92,7 @@ const es: Dict = {
   'home.rooms.title': 'Los apartamentos',
   'home.rooms.text': 'Antiguos establos y graneros de la finca convertidos en apartamentos con vigas de madera y piedra vista.',
   'home.gallery.title': 'Sa Vall en imágenes',
-  'plan.intro': 'Sa Vall tiene seis apartamentos repartidos entre la planta baja y la primera planta, además de la casa de la familia y el porche donde servimos el desayuno.',
+  'plan.intro': 'Sa Vall tiene seis apartamentos repartidos entre la planta baja y la primera planta, además de la casa principal, con la recepción, y la porxada rodona, el comedor común.',
   'plan.floorplan': 'Plano',
   'gallery.hint': 'Pulsa una foto para verla más grande.',
   'gallery.close': 'Cerrar',
@@ -140,7 +139,7 @@ const en: Dict = {
   'home.rooms.title': 'The apartments',
   'home.rooms.text': 'The estate’s old stables and granaries, turned into apartments with wooden beams and exposed stone.',
   'home.gallery.title': 'Sa Vall in pictures',
-  'plan.intro': 'Sa Vall has six apartments on the ground and first floors, plus the family house and the porch where we serve breakfast.',
+  'plan.intro': 'Sa Vall has six apartments on the ground and first floors, plus the main house, with the reception, and the round porch, the shared dining room.',
   'plan.floorplan': 'Floor plan',
   'gallery.hint': 'Click a photo to see it larger.',
   'gallery.close': 'Close',
@@ -187,7 +186,7 @@ const de: Dict = {
   'home.rooms.title': 'Die Apartments',
   'home.rooms.text': 'Die alten Ställe und Getreidespeicher des Landguts, umgebaut zu Apartments mit Holzbalken und Natursteinwänden.',
   'home.gallery.title': 'Sa Vall in Bildern',
-  'plan.intro': 'Sa Vall hat sechs Apartments im Erd- und Obergeschoss, dazu das Haus der Familie und die Veranda, auf der wir das Frühstück servieren.',
+  'plan.intro': 'Sa Vall hat sechs Apartments im Erd- und Obergeschoss, dazu das Haupthaus mit der Rezeption und die runde Veranda als gemeinsamen Speiseraum.',
   'plan.floorplan': 'Grundriss',
   'gallery.hint': 'Klicken Sie auf ein Foto, um es zu vergrößern.',
   'gallery.close': 'Schließen',

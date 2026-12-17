@@ -13,7 +13,7 @@
      "rooms": [
       {
        "title": "1. SA BOAL I",
-       "html": "<p>Apartament doble de 40 m2 amb dormitori, cuina equipada, sala d’estar, bany, televisió per satèlit i dues terraces que sumen 40 m2. També hi ha calefacció.</p>\n<p>A l’interior hi destaquen les bigues de fusta de reure, i la pedra vista de la construcció original. Antigament, aquest apartament era la zona per guardar les bísties i el seu menjar, i a Mallorca, aquesta zona rep el nom de Boal.</p>\n<p>És l’apartament més proper a la piscina, i un dels més elegants, decorat completament amb mobles antics de la nostra família.</p>",
+       "html": "<p>Apartament doble de 40 m2 amb dormitori, cuina equipada, sala d’estar, bany, televisió per satèlit i dues terraces que sumen 40 m2. També hi ha calefacció.</p>\n<p>A l’interior hi destaquen les bigues de fusta de reure, i la pedra vista de la construcció original. Antigament, aquest apartament era la zona per guardar les bísties i el seu menjar, i a Mallorca, aquesta zona rep el nom de Boal.</p>\n<p>És l’apartament més proper a la piscina, i un dels més elegants, decorat completament amb mobles antics.</p>",
        "images": [
         "/images/boali2.webp",
         "/images/boali3.webp",
@@ -33,7 +33,7 @@
       },
       {
        "title": "7. SA CASA",
-       "html": "<p>És l’estància destinada a Recepció, i a l’habitatge de la família Pascual Durán. Si necessitau res, és on ens trobareu a qualcevol hora.</p>",
+       "html": "<p>És l’estància destinada a Recepció.</p>",
        "images": [
         "/images/cuina.webp"
        ]
@@ -97,7 +97,7 @@
    "sections": [
     {
      "title": "Com arribar en cotxe",
-     "html": "<p>La finca de Sa Vall de Son Macià es situa al llevant de Mallorca, a uns 50 Km de Palma, en una zona assolellada, amb famoses cales verges, coves milenàries i poblets agrícoles. Per arribar-hi des de l’Areoport de Son Sant Joan (Palma de Mallorca), s’ha d’agafar l’autopista en direcció a Santanyí, i posteriorment desviar-se en direcció a Manacor. Abans d’arribar-hi, pasarem pels següents pobles: Algaida, Montuïri, Vilafranca, i finalment, Manacor. Quan arribem a \"la citutat de les perles\", l’atravassarem per una llarga avinguda, amb altes faroles, en direcció a Felanitx. Sortirem del poble per la carretera de Felanitx, hi circularem aproximadament 4 Km, fins a arribar a la desviació cap a Son Macià, la qual ens caurà a l’esquerra. Agafant la carretereta sinuosa i estreta que transcorr pel mig de suaus turons, avançarem uns 3 Km més, i just abans de la senyalització que anuncia l’entrada a Son Macià, veurem el cartell de \"Sa Vall\", a la dreta, que ens mostrarà el camí fins a la casa. Si arribau pel febrer, vos rebran els ametllers florits, i si no, en qualcevol cas, hi trobareu la Família Pasqual Duran amb un somriure i amb l’hospitalitat per la qual Sa Vall sempre s’ha caracteritzat.</p>"
+     "html": "<p>La finca de Sa Vall de Son Macià es situa al llevant de Mallorca, a uns 50 Km de Palma, en una zona assolellada, amb famoses cales verges, coves milenàries i poblets agrícoles. Per arribar-hi des de l’Areoport de Son Sant Joan (Palma de Mallorca), s’ha d’agafar l’autopista en direcció a Santanyí, i posteriorment desviar-se en direcció a Manacor. Abans d’arribar-hi, pasarem pels següents pobles: Algaida, Montuïri, Vilafranca, i finalment, Manacor. Quan arribem a \"la citutat de les perles\", l’atravassarem per una llarga avinguda, amb altes faroles, en direcció a Felanitx. Sortirem del poble per la carretera de Felanitx, hi circularem aproximadament 4 Km, fins a arribar a la desviació cap a Son Macià, la qual ens caurà a l’esquerra. Agafant la carretereta sinuosa i estreta que transcorr pel mig de suaus turons, avançarem uns 3 Km més, i just abans de la senyalització que anuncia l’entrada a Son Macià, veurem el cartell de \"Sa Vall\", a la dreta, que ens mostrarà el camí fins a la casa. Si arribau pel febrer, vos rebran els ametllers florits.</p>"
     },
     {
      "title": "Com arribar en tren",
@@ -127,7 +127,7 @@
      "rooms": [
       {
        "title": "1. \"SA BOAL I\" (EL ESTABLO I)",
-       "html": "<p>Apartamento doble de 40 m2 con dormitorio, cocina equipada, sala de estar, baño, televisión por satélite y dos terrazas que suman 40 m2. También hay calefacción.</p>\n<p>En el interior destacan las vigas de madera de roble, y las paredes de piedra de la construcción original. \"Boal\", en mallorquín significa establo; y es que antes de reformar la casa, este apartamento tenía esta función.</p>\n<p>Es el apartamento más cercano a la piscina, y uno de los más elegantes, decorado con muebles antiguos de nuestra familia.</p>",
+       "html": "<p>Apartamento doble de 40 m2 con dormitorio, cocina equipada, sala de estar, baño, televisión por satélite y dos terrazas que suman 40 m2. También hay calefacción.</p>\n<p>En el interior destacan las vigas de madera de roble, y las paredes de piedra de la construcción original. \"Boal\", en mallorquín significa establo; y es que antes de reformar la casa, este apartamento tenía esta función.</p>\n<p>Es el apartamento más cercano a la piscina, y uno de los más elegantes, decorado con muebles antiguos.</p>",
        "images": [
         "/images/boali2.webp",
         "/images/boali3.webp",
@@ -147,7 +147,7 @@
       },
       {
        "title": "7. \"SA CASA\" (LA CASA)",
-       "html": "<p>Es la estancia destinada a recepción, y a la vivienda de la familia Pasqual Duran. Si necesitáis algo es donde nos encontraréis a cualquier hora.</p>",
+       "html": "<p>Es la estancia destinada a recepción.</p>",
        "images": [
         "/images/cuina.webp"
        ]
@@ -211,7 +211,7 @@
    "sections": [
     {
      "title": "Cómo llegar a Sa Vall en coche",
-     "html": "<p>La finca de Sa Vall de Son Macià está situada en la isla de Mallorca, a unos 50 Km de Palma, en una zona soleada que cuenta con famosas calas vírgenes, cuevas milenarias y pueblecitos rurales. Para llegar desde el Aeropuerto de Son Sant Joan (Palma de Mallorca), se debe tomar la autopista en dirección a Santanyí, y posteriormente desviarse en dirección a Manacor. Antes de llegar a Manacor, pasaréis por los siguientes pueblos: Algaida, Montuïri, Vilafranca y, finalmente, Manacor. Al llegar a \"la Ciudad de las Perlas\", la atravesaremos por una larga avenida de altas farolas, en dirección a Felanitx. Saldremos del pueblo por la carretera de Felanitx, circularemos por ella unos 4 Km, hasta llegar a la desviación hacia Son Macià situada a nuestra izquierda. Cogiendo la carretera sinuosa y estrecha que trascurre en medio de suaves colinas, avanzaremos 3 Km más, y justo antes de la señal que anuncia la entrada en Son Macià, veremos el cartel de \"Sa Vall\", a la derecha, la cual nos mostrará el camino hasta la casa. Si nos visitáis en febrero, os recibirán los almendros en flor, y si no, y en cualquier caso, encontraréis la Familia Pasqual Duran que os recibirá con una sonrisa y con hospitalidad.</p>"
+     "html": "<p>La finca de Sa Vall de Son Macià está situada en la isla de Mallorca, a unos 50 Km de Palma, en una zona soleada que cuenta con famosas calas vírgenes, cuevas milenarias y pueblecitos rurales. Para llegar desde el Aeropuerto de Son Sant Joan (Palma de Mallorca), se debe tomar la autopista en dirección a Santanyí, y posteriormente desviarse en dirección a Manacor. Antes de llegar a Manacor, pasaréis por los siguientes pueblos: Algaida, Montuïri, Vilafranca y, finalmente, Manacor. Al llegar a \"la Ciudad de las Perlas\", la atravesaremos por una larga avenida de altas farolas, en dirección a Felanitx. Saldremos del pueblo por la carretera de Felanitx, circularemos por ella unos 4 Km, hasta llegar a la desviación hacia Son Macià situada a nuestra izquierda. Cogiendo la carretera sinuosa y estrecha que trascurre en medio de suaves colinas, avanzaremos 3 Km más, y justo antes de la señal que anuncia la entrada en Son Macià, veremos el cartel de \"Sa Vall\", a la derecha, la cual nos mostrará el camino hasta la casa. Si nos visitáis en febrero, os recibirán los almendros en flor.</p>"
     },
     {
      "title": "Cómo llegar a Sa Vall en tren",
@@ -241,7 +241,7 @@
      "rooms": [
       {
        "title": "SA BOAL I (THE STABLE I)",
-       "html": "<p>40-square-meter double capacity apartment with a bedroom, fully equipped kitchen, living room, bathroom, satellite TV and two terraces which together measure 40 m2. The apartment is also furnished with a heating unit.</p>\n<p>The interior of the apartment features an oak wood beamed ceiling and the stone walls of the original building. In the past, this apartment was used as a stable, to house animals and their food. In Majorca this type of construction is popularly known as a boal.</p>\n<p>This is the closest apartment to the swimming pool, not to mention one of the most elegant units, fully decorated with antique furniture handed down from generation to generation within our family.</p>",
+       "html": "<p>40-square-meter double capacity apartment with a bedroom, fully equipped kitchen, living room, bathroom, satellite TV and two terraces which together measure 40 m2. The apartment is also furnished with a heating unit.</p>\n<p>The interior of the apartment features an oak wood beamed ceiling and the stone walls of the original building. In the past, this apartment was used as a stable, to house animals and their food. In Majorca this type of construction is popularly known as a boal.</p>\n<p>This is the closest apartment to the swimming pool, not to mention one of the most elegant units, fully decorated with antique furniture.</p>",
        "images": [
         "/images/boali2.webp",
         "/images/boali3.webp",
@@ -261,7 +261,7 @@
       },
       {
        "title": "7. SA CASA (THE HOUSE)",
-       "html": "<p>This building houses the reception desk and the living quarters of the Pasqual-Duran family. If you need anything at all, this is where you will find us, at any time of the day.</p>",
+       "html": "<p>This building houses the reception.</p>",
        "images": [
         "/images/cuina.webp"
        ]
@@ -325,7 +325,7 @@
    "sections": [
     {
      "title": "Getting to Sa Vall by car",
-     "html": "<p>The Sa Vall estate in Son Macià is located in the east of Majorca, some 50 km away from Palma, in a sunny area that boasts famous virgin coves along the coast, thousand-year-old caves and small farming villages. To get there from the Son Sant Joan Airport (in Palma), take the motorway towards Santanyí, and exit at the Manacor junction, following the signs towards Manacor. Along the way, you will pass through the towns of Algaida, Montuïri and Vilafranca, before you finally reach Manacor. Once you have arrived in Manacor, follow the signs towards Felanitx. Cross through the town on a long avenue, until you reach a small roundabout, roughly half way up the hill. Take the Felanitx  highway out of town. Continue along the Felanitx highway some 4 km until you come to the Son Macià road sign, on the left. Continue approximately 3 km along this winding narrow road through the rolling hills, and just before you arrive at the entrance sign to Son Macià, there will be a \"Sa Vall\" sign on the  right, which will lead you to the estate. If you come in February, you will be greeted by the blooming almond groves. If not, and regardless of when you come, the Pasqual-Duran family will be there to welcome you with the warm smiles and hospitality that Sa Vall has always been known for.</p>"
+     "html": "<p>The Sa Vall estate in Son Macià is located in the east of Majorca, some 50 km away from Palma, in a sunny area that boasts famous virgin coves along the coast, thousand-year-old caves and small farming villages. To get there from the Son Sant Joan Airport (in Palma), take the motorway towards Santanyí, and exit at the Manacor junction, following the signs towards Manacor. Along the way, you will pass through the towns of Algaida, Montuïri and Vilafranca, before you finally reach Manacor. Once you have arrived in Manacor, follow the signs towards Felanitx. Cross through the town on a long avenue, until you reach a small roundabout, roughly half way up the hill. Take the Felanitx  highway out of town. Continue along the Felanitx highway some 4 km until you come to the Son Macià road sign, on the left. Continue approximately 3 km along this winding narrow road through the rolling hills, and just before you arrive at the entrance sign to Son Macià, there will be a \"Sa Vall\" sign on the  right, which will lead you to the estate. If you come in February, you will be greeted by the blooming almond groves.</p>"
     },
     {
      "title": "Getting to Sa Vall by train",
@@ -355,7 +355,7 @@
      "rooms": [
       {
        "title": "1. SA BOAL I (THE STABLE I)",
-       "html": "<p>Apartment für zwei Personen, 40 m2, mit Schlafzimmer, komplett eingerichteter Küche, Wohnzimmer, Bad, Fernseher mit Satellitenanschluss und zwei Terrassen mit insgesamt 40 m2 Fläche, sowie Zentralheizung.</p>\n<p>Besonders erwähnenswert sind die Decke aus Eichenbalken und die naturbelassenen Steinmauern des ursprünglichen Gebäudes, in dem ehemals die landwirtschaftlichen Nutztiere und das Tierfutter aufbewahrt wurden.</p>\n<p>Dieser Stalltrakt wird im Mallorquinischen boal genannt. Trotzdem ist es eines der elegantesten Apartments und vollständig mit antiken Möbeln der Familie ausgestattet; ausserdem hat man den kürzesten Weg zum Swimminpool.</p>",
+       "html": "<p>Apartment für zwei Personen, 40 m2, mit Schlafzimmer, komplett eingerichteter Küche, Wohnzimmer, Bad, Fernseher mit Satellitenanschluss und zwei Terrassen mit insgesamt 40 m2 Fläche, sowie Zentralheizung.</p>\n<p>Besonders erwähnenswert sind die Decke aus Eichenbalken und die naturbelassenen Steinmauern des ursprünglichen Gebäudes, in dem ehemals die landwirtschaftlichen Nutztiere und das Tierfutter aufbewahrt wurden.</p>\n<p>Dieser Stalltrakt wird im Mallorquinischen boal genannt. Trotzdem ist es eines der elegantesten Apartments und vollständig mit antiken Möbeln ausgestattet; ausserdem hat man den kürzesten Weg zum Swimminpool.</p>",
        "images": [
         "/images/boali2.webp",
         "/images/boali3.webp",
@@ -375,7 +375,7 @@
       },
       {
        "title": "7. SA CASA (Das Haus)",
-       "html": "<p>Im Haupthaus befindet sich die Rezeption sowie die Wohnräume der Familie Pasqual-Duran. Hier stehen wir jederzeit zu Ihrer Verfügung.</p>",
+       "html": "<p>Im Haupthaus befindet sich die Rezeption. Hier stehen wir jederzeit zu Ihrer Verfügung.</p>",
        "images": [
         "/images/cuina.webp"
        ]
@@ -439,7 +439,7 @@
    "sections": [
     {
      "title": "Wie kommt man mit dem Auto nach Sa Vall?",
-     "html": "<p>Das Anwesen Sa Vall in Son Macià liegt zwischen sonnigen Hügeln im Osten Mallorcas, ca.50 km von Palma entfernt; diese Gegend ist bekannt aufgrund der naturbelassenen Buchten, berühmten Tropfsteinhöhlen und ruhigen Bauerndörfer. Vom Flughafen Son Sant Joan (Palma de Mallorca) nehmen Sie die Autobahn Richtung Santanyí, und fahren an der Ausfahrt Richtung Manacor ab. Bevor Sie dort ankommen, fahren Sie durch folgende Ortschaften: Algaida, Montuiri, Vilafranca und endlich Manacor. In der »Perlenstadt« angekommen, nehmen Sie die Hauptstrasse Richtung Felanitx. Nach Verlassen der Ortschaft sind es noch ca. 4 km bis Sie dann nach links Richtung Son Macià abbiegen und auf eine kleinere und kurvenreiche Landstrasse gelangen, die sich zwischen sanften Hügeln schlängelt und der Sie weitere 3 km folgen. Kurz vor dem Ortseingang von Son Macià können sie rechts den Wegweiser nach Sa Vall sehen, der Sie zum Anwsen leitet. Falls Sie im Februar kommen, werden Sie von blühenden Mandelbäumen empfangen und falls nicht, heisst Sie auf jeden Fall die Familie Pasqual-Duran mit einem freundlichen Lächeln und der für sie charakteristischen Gastfreundlichkeit willkommen.</p>"
+     "html": "<p>Das Anwesen Sa Vall in Son Macià liegt zwischen sonnigen Hügeln im Osten Mallorcas, ca.50 km von Palma entfernt; diese Gegend ist bekannt aufgrund der naturbelassenen Buchten, berühmten Tropfsteinhöhlen und ruhigen Bauerndörfer. Vom Flughafen Son Sant Joan (Palma de Mallorca) nehmen Sie die Autobahn Richtung Santanyí, und fahren an der Ausfahrt Richtung Manacor ab. Bevor Sie dort ankommen, fahren Sie durch folgende Ortschaften: Algaida, Montuiri, Vilafranca und endlich Manacor. In der »Perlenstadt« angekommen, nehmen Sie die Hauptstrasse Richtung Felanitx. Nach Verlassen der Ortschaft sind es noch ca. 4 km bis Sie dann nach links Richtung Son Macià abbiegen und auf eine kleinere und kurvenreiche Landstrasse gelangen, die sich zwischen sanften Hügeln schlängelt und der Sie weitere 3 km folgen. Kurz vor dem Ortseingang von Son Macià können sie rechts den Wegweiser nach Sa Vall sehen, der Sie zum Anwsen leitet. Falls Sie im Februar kommen, werden Sie von blühenden Mandelbäumen empfangen.</p>"
     },
     {
      "title": "Wie kommt man mit dem Zug nach Sa Vall?",
