@@ -23,33 +23,37 @@ DirectoryIndex index.html
   # Restes del WordPress antic (estava infectat): bloquejats
   RewriteRule ^(wp-admin|wp-login\.php|xmlrpc\.php|wp-json|wp-content|wp-includes)(/|$) - [F,L]
 
+  # Carpeta base (permet tenir la web a l'arrel del domini o dins una subcarpeta)
+  RewriteCond %{REQUEST_URI}::$1 ^(.*?/)(.*)::\2$
+  RewriteRule ^(.*)$ - [E=BASE:%1]
+
   # Portada: idioma segons el navegador (català per defecte)
   RewriteCond %{HTTP:Accept-Language} ^(es|en|de) [NC]
-  RewriteRule ^$ /%1/ [L,R=302]
-  RewriteRule ^$ /ca/ [L,R=302]
+  RewriteRule ^$ %{ENV:BASE}%1/ [L,R=302]
+  RewriteRule ^$ %{ENV:BASE}ca/ [L,R=302]
 
   # Adreces de la web antiga
-  RewriteRule ^pagina-exemple/?$ /ca/ [L,R=301]
-  RewriteRule ^galeria/?$ /ca/galeria/ [L,R=301]
-  RewriteRule ^216-2/?$ /ca/com-arribar/ [L,R=301]
-  RewriteRule ^contacte/?$ /ca/contacte/ [L,R=301]
-  RewriteRule ^planol-2/?$ /ca/planol/ [L,R=301]
-  RewriteRule ^inicio/?$ /es/ [L,R=301]
-  RewriteRule ^galeria-cast/?$ /es/galeria/ [L,R=301]
-  RewriteRule ^localizacion/?$ /es/como-llegar/ [L,R=301]
-  RewriteRule ^contacto/?$ /es/contacto/ [L,R=301]
-  RewriteRule ^plano/?$ /es/plano/ [L,R=301]
-  RewriteRule ^home/?$ /en/ [L,R=301]
-  RewriteRule ^gallery/?$ /en/gallery/ [L,R=301]
-  RewriteRule ^location/?$ /en/location/ [L,R=301]
-  RewriteRule ^contact/?$ /en/contact/ [L,R=301]
-  RewriteRule ^plan/?$ /en/plan/ [L,R=301]
-  RewriteRule ^home-2/?$ /de/ [L,R=301]
-  RewriteRule ^galerie/?$ /de/galerie/ [L,R=301]
-  RewriteRule ^standort/?$ /de/anfahrt/ [L,R=301]
-  RewriteRule ^kontakt/?$ /de/kontakt/ [L,R=301]
-  RewriteRule ^grundriss/?$ /de/grundriss/ [L,R=301]
-  RewriteRule ^(antic|wp)(/|$) /ca/ [L,R=301]
+  RewriteRule ^pagina-exemple/?$ %{ENV:BASE}ca/ [L,R=301]
+  RewriteRule ^galeria/?$ %{ENV:BASE}ca/galeria/ [L,R=301]
+  RewriteRule ^216-2/?$ %{ENV:BASE}ca/com-arribar/ [L,R=301]
+  RewriteRule ^contacte/?$ %{ENV:BASE}ca/contacte/ [L,R=301]
+  RewriteRule ^planol-2/?$ %{ENV:BASE}ca/planol/ [L,R=301]
+  RewriteRule ^inicio/?$ %{ENV:BASE}es/ [L,R=301]
+  RewriteRule ^galeria-cast/?$ %{ENV:BASE}es/galeria/ [L,R=301]
+  RewriteRule ^localizacion/?$ %{ENV:BASE}es/como-llegar/ [L,R=301]
+  RewriteRule ^contacto/?$ %{ENV:BASE}es/contacto/ [L,R=301]
+  RewriteRule ^plano/?$ %{ENV:BASE}es/plano/ [L,R=301]
+  RewriteRule ^home/?$ %{ENV:BASE}en/ [L,R=301]
+  RewriteRule ^gallery/?$ %{ENV:BASE}en/gallery/ [L,R=301]
+  RewriteRule ^location/?$ %{ENV:BASE}en/location/ [L,R=301]
+  RewriteRule ^contact/?$ %{ENV:BASE}en/contact/ [L,R=301]
+  RewriteRule ^plan/?$ %{ENV:BASE}en/plan/ [L,R=301]
+  RewriteRule ^home-2/?$ %{ENV:BASE}de/ [L,R=301]
+  RewriteRule ^galerie/?$ %{ENV:BASE}de/galerie/ [L,R=301]
+  RewriteRule ^standort/?$ %{ENV:BASE}de/anfahrt/ [L,R=301]
+  RewriteRule ^kontakt/?$ %{ENV:BASE}de/kontakt/ [L,R=301]
+  RewriteRule ^grundriss/?$ %{ENV:BASE}de/grundriss/ [L,R=301]
+  RewriteRule ^(antic|wp)(/|$) %{ENV:BASE}ca/ [L,R=301]
 </IfModule>
 
 <IfModule mod_headers.c>

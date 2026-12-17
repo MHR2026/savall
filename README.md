@@ -14,7 +14,7 @@ La versió de WordPress netejada (abans de passar-la a codi) és a la branca `wo
 ```bash
 npm install
 npm run dev      # desenvolupament a http://localhost:4321
-npm run build    # genera la web a dist/
+npm run build    # genera la web a dist/ (amb enllaços relatius: scripts/relative-paths.mjs)
 ```
 
 ## On s'edita el contingut
@@ -39,6 +39,7 @@ l'arrel de la web (o un nivell per damunt). Diagnòstic: `/api/contacto.php?chec
 
 ## Publicació a IONOS
 
-Pujar el contingut de `dist/` a la carpeta de la web (inclosos els fitxers ocults `.htaccess`).
+Pujar el contingut de `dist/` a la carpeta de la web (inclosos els fitxers ocults `.htaccess`). Els enllaços són
+relatius: la web funciona igual a l'arrel del domini, dins una subcarpeta o oberta des de l'ordinador.
 `.github/workflows/deploy.yml` ho fa tot sol per SFTP quan es configuren els secrets `SFTP_HOST`,
 `SFTP_USER`, `SFTP_PASSWORD` i `SFTP_PATH`.

@@ -106,7 +106,8 @@ if (isset($_GET['check'])) {
 $lang = in_array($_POST['lang'] ?? '', LANGS, true) ? $_POST['lang'] : LANGS[0];
 // Página de contacto de cada idioma
 const CONTACT = ['ca' => 'contacte', 'es' => 'contacto', 'en' => 'contact', 'de' => 'kontakt'];
-$back = "/$lang/" . CONTACT[$lang] . "/";
+// Rutas relativas a /api/: la web funciona igual en la raíz del dominio o en una subcarpeta
+$back = "../$lang/" . CONTACT[$lang] . "/";
 $thanks = $back . "gracies/";
 
 function fail(string $back, string $reason): void {
