@@ -1,0 +1,23 @@
+---
+// Mapa de Google que solo se carga si el visitante lo pide (sin cookies de terceros por defecto).
+import Icon from './Icon.astro';
+import { mapEmbed, mapsUrl, useTranslations, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+---
+<div class="relative min-h-[360px] overflow-hidden rounded-2xl bg-sand ring-1 ring-line" data-map={mapEmbed(lang)}>
+  <img src="/images/aeria2.webp" alt="" loading="lazy" class="absolute inset-0 h-full w-full object-cover opacity-50" />
+  <div class="relative flex min-h-[360px] items-center justify-center p-6"><div class="flex max-w-sm flex-col items-center gap-3 rounded-2xl bg-white/95 p-6 text-center shadow-lg">
+    <button type="button" class="inline-flex items-center gap-2 rounded-full bg-olive px-6 py-3 font-semibold text-white hover:bg-olive-dark"><Icon name="pin" class="h-5 w-5" />{t('map.button')}</button>
+    <a href={mapsUrl} target="_blank" rel="noopener" class="text-sm font-semibold text-olive underline">{t('cta.directions')} ↗</a>
+    <p class="max-w-xs text-xs text-ink/70">{t('map.note')}</p>
+  </div></div>
+</div>
+<script>
+  document.querySelectorAll<HTMLElement>('[data-map]').forEach((box) => {
+    box.querySelector('button')?.addEventListener('click', () => {
+      box.innerHTML = `<iframe src="${box.dataset.map}" title="Google Maps" class="absolute inset-0 h-full w-full border-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>`;
+    });
+  });
+</script>

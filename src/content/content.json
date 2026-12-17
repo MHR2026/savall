@@ -1,0 +1,497 @@
+{
+ "ca": {
+  "home": {
+   "title": "Inici",
+   "intro": "<p>Sa Vall és una possessió mallorquina del segle XVI, totalment restaurada respectant l’arquitectura tradicional però amb totes les comoditats: amplis apartaments i habitacions totalment equipats amb calefacció, televisió, bany, piscina, sala de reunions… Sa Vall està situada devora Son Macià, un petit poblet del llevant mallorquí, a tan sols 15 minuts de la platja. En aquest indret trobarem una harmònica combinació d’entorn rural i comoditats per tal de gaudir d’unes vacances diferents.</p>"
+  },
+  "plan": {
+   "title": "Plànol",
+   "floors": [
+    {
+     "title": "PLANTA BAIXA",
+     "plan": "/images/plantapis.webp",
+     "rooms": [
+      {
+       "title": "1. SA BOAL I",
+       "html": "<p>Apartament doble de 40 m2 amb dormitori, cuina equipada, sala d’estar, bany, televisió per satèlit i dues terraces que sumen 40 m2. També hi ha calefacció.</p>\n<p>A l’interior hi destaquen les bigues de fusta de reure, i la pedra vista de la construcció original. Antigament, aquest apartament era la zona per guardar les bísties i el seu menjar, i a Mallorca, aquesta zona rep el nom de Boal.</p>\n<p>És l’apartament més proper a la piscina, i un dels més elegants, decorat completament amb mobles antics de la nostra família.</p>",
+       "images": [
+        "/images/boali2.webp",
+        "/images/boali3.webp",
+        "/images/boali4.webp",
+        "/images/boali1.webp"
+       ]
+      },
+      {
+       "title": "2. SA BOAL II",
+       "html": "<p>Apartament doble de 40m2 , amb dormitori, calefacció, cuina equipada, sala d’estar, bany, televisió per satèlit i dues terraces que juntes sumen 40 m2.</p>\n<p>A l’interior hi destaquen les bigues de fusta de reure, la pedra vista de la construcció original, la seva escassa altura, la qual el fa especialment acollidor, així com una gran columna de pedra que antigament ajudava a aguantar l’estructura.</p>\n<p>Juntament amb \"Sa Boal I\", és l’apartament més proper a la piscina.</p>",
+       "images": [
+        "/images/boalii1.webp",
+        "/images/boalii4.webp",
+        "/images/boalii2.webp",
+        "/images/boalii3.webp"
+       ]
+      },
+      {
+       "title": "7. SA CASA",
+       "html": "<p>És l’estància destinada a Recepció, i a l’habitatge de la família Pascual Durán. Si necessitau res, és on ens trobareu a qualcevol hora.</p>",
+       "images": [
+        "/images/cuina.webp"
+       ]
+      },
+      {
+       "title": "8. SA PORXADA RODONA",
+       "html": "<p>És el menjador i sala de reunió pels clients que ens visiten, té 22m2, i desposa de calefacció. Aquí és on, si voleu, us podem servir el berenar dels matins i els sopars. També hi podeu anar a qualcevol hora per parlar, beure un refresc, jugar amb jocs de taula, etc…</p>\n<p>Aquesta estància era l’antic forn de llenya de la finca i també servia per guardar-hi les eines del camp. El que més destaca és el solràs en forma de bòveda de mig punt, així com els dos portals rodons de les entrades. S’hi conserva la boca del forn i la gruixa de les seves antigues parets, l’aïllen del fret a l’hivern, i de la calor a l’istiu.</p>",
+       "images": [
+        "/images/savall10.webp",
+        "/images/menjador1.webp"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "PLANTA PIS",
+     "plan": "/images/platabaixa.webp",
+     "rooms": [
+      {
+       "title": "3. ES GRANER DE BLAT",
+       "html": "<p>Apartament doble de 44m2, amb dormitori, calefacció, cuina equipada, sala d’estar, bany, televisió per satèlit i una de les terraces de 20m2 amb millor vista de la finca: s’hi veu tot l’entorn, el poble, així com la sortida i la posta del sol.</p>\n<p>A l’interior hi destaquen les vistes que es poden contemplar des de cada una de les finestres, així com l’amplitut de cada una de les estàncies. El llit que hi ha al dormitori d’aquest apartament ha sigut heretat per generacions de pares i fills de la família Pasqual.</p>\n<p>El conjunt d’aquesta estància constituia l’antic graner de Blat, lloc on es guardava la collita d’aquest cereal durant tot l’any.</p>",
+       "images": [
+        "/images/blat4.webp",
+        "/images/blat2.webp",
+        "/images/blat3.webp",
+        "/images/blat1.webp"
+       ]
+      },
+      {
+       "title": "4. ES GRANER DE SA SIVADA",
+       "html": "<p>Es tracta d’una acollidora i \"coquetona\" habitació de 24m2, amb bany, calefacció, nevera, televisió per satèlit, i  una gran terraça de 20m2 amb vistes impresionants de l’entorn i la piscina.</p>\n<p>Està decorada amb mobles i làmpares antigues, heretats per la família Durán.</p>\n<p>Antigament, aquesta habitació era el lloc on s’hi guardava la collita de sivada durant tot l’any.</p>",
+       "images": [
+        "/images/civada1.webp",
+        "/images/civada2.webp"
+       ]
+      },
+      {
+       "title": "5. ES GRANER DE S'ORDI",
+       "html": "<p>Es tracta d’una àmplia habitació de 32m2, amb bany, calefacció, nevera, televisió per satèlit i finestra balconera.</p>\n<p>El més destacable d’aquesta estàcia és l’existència del conducte de la ximeneia de la cuina de Sa Casa.</p>\n<p>Aquesta circunstància ha sigut aprofitada per fer el capsal del llit, la qual cosa li dóna un toc important d’originalitat i calidesa.</p>",
+       "images": [
+        "/images/ordi1.webp",
+        "/images/ordi2.webp"
+       ]
+      },
+      {
+       "title": "6. ES SOSTRE",
+       "html": "<p>Apartament doble de dues habitacions dobles amb un total de 61m2 construits i 24m2 de terraça , amb bany, calefacció, cuina completa, televisió per satèlit i sala de estar.</p>",
+       "images": [
+        "/images/sostre1.webp",
+        "/images/sostre2.webp",
+        "/images/sostre3.webp",
+        "/images/sostre4.webp"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "location": {
+   "title": "Localització",
+   "sections": [
+    {
+     "title": "Com arribar en cotxe",
+     "html": "<p>La finca de Sa Vall de Son Macià es situa al llevant de Mallorca, a uns 50 Km de Palma, en una zona assolellada, amb famoses cales verges, coves milenàries i poblets agrícoles. Per arribar-hi des de l’Areoport de Son Sant Joan (Palma de Mallorca), s’ha d’agafar l’autopista en direcció a Santanyí, i posteriorment desviar-se en direcció a Manacor. Abans d’arribar-hi, pasarem pels següents pobles: Algaida, Montuïri, Vilafranca, i finalment, Manacor. Quan arribem a \"la citutat de les perles\", l’atravassarem per una llarga avinguda, amb altes faroles, en direcció a Felanitx. Sortirem del poble per la carretera de Felanitx, hi circularem aproximadament 4 Km, fins a arribar a la desviació cap a Son Macià, la qual ens caurà a l’esquerra. Agafant la carretereta sinuosa i estreta que transcorr pel mig de suaus turons, avançarem uns 3 Km més, i just abans de la senyalització que anuncia l’entrada a Son Macià, veurem el cartell de \"Sa Vall\", a la dreta, que ens mostrarà el camí fins a la casa. Si arribau pel febrer, vos rebran els ametllers florits, i si no, en qualcevol cas, hi trobareu la Família Pasqual Duran amb un somriure i amb l’hospitalitat per la qual Sa Vall sempre s’ha caracteritzat.</p>"
+    },
+    {
+     "title": "Com arribar en tren",
+     "html": "<p>Des de l’Areoport de Son Sant Joan, s’ha d’agafar el bus fins a Palma i baixar a la Plaça d’Espanya. Allà hi trobarem el Parc de les Estacions, des d’on parteix el tren  que vos durà fins a Manacor. Quan hi arribeu, ens trucau i gustosament, vos vendrem a cercar, per dur-vos fins a Sa Vall, que només està a 6 Km de Manacor. Horari de trens Palma-Inca-Manacor: <a href=\"https://www.tib.org/\" target=\"_blank\" rel=\"noopener\">https://www.tib.org/</a></p>"
+    },
+    {
+     "title": "Altres opcions",
+     "html": "<p>Vos podem venir a cercar a l’Areoport, només és qüestió de posar-nos d’acort.</p>"
+    }
+   ]
+  },
+  "contact": {
+   "title": "Contacte"
+  }
+ },
+ "es": {
+  "home": {
+   "title": "Inicio",
+   "intro": "<p>Sa Vall es una casa de campo mallorquina del siglo XVI, totalmente restaurada respetando la arquitectura tradicional pero con todas las comodidades: amplios apartamentos y habitaciones totalmente equipados con calefacción, televisión, baño, piscina, sala de reuniones… Sa Vall está situada junto a Son Macià, un pequeño pueblo rural del levante mallorquín, y a tan sólo a 15 minutos de la playa. En este lugar encontraremos una armónica combinación de entorno rural y comodidades, con el objeto de poder disfrutar de unas vacaciones maravillosas.</p>"
+  },
+  "plan": {
+   "title": "Plano",
+   "floors": [
+    {
+     "title": "PLANTA BAJA",
+     "plan": "/images/plantapis.webp",
+     "rooms": [
+      {
+       "title": "1. \"SA BOAL I\" (EL ESTABLO I)",
+       "html": "<p>Apartamento doble de 40 m2 con dormitorio, cocina equipada, sala de estar, baño, televisión por satélite y dos terrazas que suman 40 m2. También hay calefacción.</p>\n<p>En el interior destacan las vigas de madera de roble, y las paredes de piedra de la construcción original. \"Boal\", en mallorquín significa establo; y es que antes de reformar la casa, este apartamento tenía esta función.</p>\n<p>Es el apartamento más cercano a la piscina, y uno de los más elegantes, decorado con muebles antiguos de nuestra familia.</p>",
+       "images": [
+        "/images/boali2.webp",
+        "/images/boali3.webp",
+        "/images/boali4.webp",
+        "/images/boali1.webp"
+       ]
+      },
+      {
+       "title": "2. \"SA BOAL II\" (EL ESTABLO II)",
+       "html": "<p>Apartamento doble de 40 m2, con dormitorio, calefacción, cocina equipada, sala de estar, baño, televisión por satélite y dos terrazas que juntas suman 40 m2.</p>\n<p>En el interior destacan las vigas de madera de roble, las paredes de piedra originales, su escasa altura que lo hace especialmente acogedor, así como una gran columna de piedra que antiguamente sujetaba toda la estructura.</p>\n<p>Junto a \"Sa Boal I\", es el apartamento más cercano a la piscina.</p>",
+       "images": [
+        "/images/boalii1.webp",
+        "/images/boalii4.webp",
+        "/images/boalii2.webp",
+        "/images/boalii3.webp"
+       ]
+      },
+      {
+       "title": "7. \"SA CASA\" (LA CASA)",
+       "html": "<p>Es la estancia destinada a recepción, y a la vivienda de la familia Pasqual Duran. Si necesitáis algo es donde nos encontraréis a cualquier hora.</p>",
+       "images": [
+        "/images/cuina.webp"
+       ]
+      },
+      {
+       "title": "8. \"SA PORXADA RODONA\" (LA GALERÍA REDONDA)",
+       "html": "<p>Es el comedor y sala de reunión para los clientes que nos visitan, posee 22 m2, y dispone de calefacción. Aquí es donde, si lo deseáis, os podremos servir el desayuno y la cena. También podéis usarlo para conversar, tomar un refresco, jugar a juegos de mesa, etc…</p>\n<p>Esta estancia era el antiguo horno de leña de la finca y también servía para guardar las herramientas para trabajar el campo. Lo que más destaca de esta sala es la bóveda de medio punto, así como los dos arcos que enmarcan las entradas. Se conserva la boca del horno, y sus gruesas paredes la aíslan del frío en invierno y del calor en verano.</p>",
+       "images": [
+        "/images/savall10.webp",
+        "/images/menjador1.webp"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "PLANTA PISO",
+     "plan": "/images/platabaixa.webp",
+     "rooms": [
+      {
+       "title": "3. \"ES GRANER DE BLAT\" (El Granero de trigo)",
+       "html": "<p>Apartamento doble de 44 m2 , con dormitorio, calefacción, cocina equipada, sala de estar, baño, televisión por satélite y una de las terrazas de 20m2 con mejor vistas a la finca: se puede apreciar todo el entorno, el pueblo, así como el amanecer y la puesta de sol.</p>\n<p>En el interior destacan las vistas que se contemplan desde cada una de las ventanas, así como la amplitud de cada estancia. La cama que hay en el dormitorio de este apartamento ha sido heredada por generaciones de la familia Pasqual.</p>\n<p>La estancia constituía el antiguo granero de trigo, lugar donde se guardaba este cereal hasta el año siguiente.</p>",
+       "images": [
+        "/images/blat4.webp",
+        "/images/blat2.webp",
+        "/images/blat3.webp",
+        "/images/blat1.webp"
+       ]
+      },
+      {
+       "title": "4. \"ES GRANER DE SA SIVADA\" (El Granero de la Avena)",
+       "html": "<p>Se trata de una acogedora y \"coqueta\" habitación de 24m2, con baño, calefacción, nevera, televisión por satélite, y una gran terraza de 20m2 con vistas impresionantes del entorno y la piscina.</p>\n<p>Está decorada a base de muebles y lámparas antiguas, herencia de la familia Duran.</p>\n<p>Antiguamente, esta habitación era el lugar donde se almacenaba la cosecha de avena durante todo el año.</p>",
+       "images": [
+        "/images/civada1.webp",
+        "/images/civada2.webp"
+       ]
+      },
+      {
+       "title": "5. \"ES GRANER DE S'ORDI\" (El Granero de la Cebada)",
+       "html": "<p>Se trata de una amplia habitación de 32m2, con baño, calefacción, nevera, televisión por satélite y ventana con balcón.</p>\n<p>Lo más destacable de esta estancia es el conducto de la chimenea de la cocina de la casa.</p>\n<p>Esta circunstancia ha sido aprovechada como cabecera de la cama, siendo un detalle original y que aporta calidez a la habitación.</p>",
+       "images": [
+        "/images/ordi1.webp",
+        "/images/ordi2.webp"
+       ]
+      },
+      {
+       "title": "6. \"ES SOSTRE\" (El pajar)",
+       "html": "<p>Apartamento de dos habitaciones dobles con un total de 61m2 construidos y 24m2 de terraza, con un baño, calefacción, cocina completa, televisión por satélite y sala de estar.</p>",
+       "images": [
+        "/images/sostre1.webp",
+        "/images/sostre2.webp",
+        "/images/sostre3.webp",
+        "/images/sostre4.webp"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "location": {
+   "title": "Localización",
+   "sections": [
+    {
+     "title": "Cómo llegar a Sa Vall en coche",
+     "html": "<p>La finca de Sa Vall de Son Macià está situada en la isla de Mallorca, a unos 50 Km de Palma, en una zona soleada que cuenta con famosas calas vírgenes, cuevas milenarias y pueblecitos rurales. Para llegar desde el Aeropuerto de Son Sant Joan (Palma de Mallorca), se debe tomar la autopista en dirección a Santanyí, y posteriormente desviarse en dirección a Manacor. Antes de llegar a Manacor, pasaréis por los siguientes pueblos: Algaida, Montuïri, Vilafranca y, finalmente, Manacor. Al llegar a \"la Ciudad de las Perlas\", la atravesaremos por una larga avenida de altas farolas, en dirección a Felanitx. Saldremos del pueblo por la carretera de Felanitx, circularemos por ella unos 4 Km, hasta llegar a la desviación hacia Son Macià situada a nuestra izquierda. Cogiendo la carretera sinuosa y estrecha que trascurre en medio de suaves colinas, avanzaremos 3 Km más, y justo antes de la señal que anuncia la entrada en Son Macià, veremos el cartel de \"Sa Vall\", a la derecha, la cual nos mostrará el camino hasta la casa. Si nos visitáis en febrero, os recibirán los almendros en flor, y si no, y en cualquier caso, encontraréis la Familia Pasqual Duran que os recibirá con una sonrisa y con hospitalidad.</p>"
+    },
+    {
+     "title": "Cómo llegar a Sa Vall en tren",
+     "html": "<p>Desde el Aeropuerto de Son Sant Joan, se coge el bus hasta Palma, bajando en la Plaza de España. Allí encontraréis el Parque de las Estaciones desde donde sale el tren hacia Manacor. Cuando lleguéis a Manacor, nos llamáis por teléfono a Sa Vall, y gustosamente os vendremos a recoger puesto que sólo hay 6 Km desde nuestra finca a la estación. Horario de trenes Palma-Inca-Manacor:: <a href=\"https://www.tib.org/\" target=\"_blank\" rel=\"noopener\">https://www.tib.org/</a></p>"
+    },
+    {
+     "title": "Otras opciones",
+     "html": "<p>Os podemos recoger en el aeropuerto, sólo es cuestión de ponernos deacuerdo.</p>"
+    }
+   ]
+  },
+  "contact": {
+   "title": "Contacto"
+  }
+ },
+ "en": {
+  "home": {
+   "title": "Home",
+   "intro": "<p>Sa Vall is a 16th-century Majorcan farmhouse that has been fully restored respecting traditional architecture, while also providing all of today's modern comforts: spacious apartments and rooms featuring heating, TV, bathrooms, a swimming pool and even a conference room... Sa Vall is nestled up against the hills of Son Macià, a small village only 15 minutes away from the island's eastern coast beaches. Nature and modern comfort come together in perfect harmony to offer you a special kind of holiday.</p>"
+  },
+  "plan": {
+   "title": "Plan",
+   "floors": [
+    {
+     "title": "THE GROUND FLOOR",
+     "plan": "/images/plantapis.webp",
+     "rooms": [
+      {
+       "title": "SA BOAL I (THE STABLE I)",
+       "html": "<p>40-square-meter double capacity apartment with a bedroom, fully equipped kitchen, living room, bathroom, satellite TV and two terraces which together measure 40 m2. The apartment is also furnished with a heating unit.</p>\n<p>The interior of the apartment features an oak wood beamed ceiling and the stone walls of the original building. In the past, this apartment was used as a stable, to house animals and their food. In Majorca this type of construction is popularly known as a boal.</p>\n<p>This is the closest apartment to the swimming pool, not to mention one of the most elegant units, fully decorated with antique furniture handed down from generation to generation within our family.</p>",
+       "images": [
+        "/images/boali2.webp",
+        "/images/boali3.webp",
+        "/images/boali4.webp",
+        "/images/boali1.webp"
+       ]
+      },
+      {
+       "title": "2. SA BOAL II (THE STABLE II)",
+       "html": "<p>A 40-square-meter double capacity apartment with a bedroom, heating unit, fully equipped kitchen, living room, bathroom, satellite TV and two terraces which together measure 40 m2.</p>\n<p>The interior of the apartment features the stone walls of the original building and a low oak wood beamed ceiling, making for a remarkably cosy setting, as well as a large stone column which in past times served as a means of structural support.</p>\n<p>Along with \"Sa Boal I\", this apartment is one of the closest units to the swimming pool.</p>",
+       "images": [
+        "/images/boalii1.webp",
+        "/images/boalii4.webp",
+        "/images/boalii2.webp",
+        "/images/boalii3.webp"
+       ]
+      },
+      {
+       "title": "7. SA CASA (THE HOUSE)",
+       "html": "<p>This building houses the reception desk and the living quarters of the Pasqual-Duran family. If you need anything at all, this is where you will find us, at any time of the day.</p>",
+       "images": [
+        "/images/cuina.webp"
+       ]
+      },
+      {
+       "title": "8. SA PORXADA RODONA (THE ROUND PORCH)",
+       "html": "<p>This 22-square-meter area with heating has been designated as the dining room and meeting place for our guests. It is here where, if you like, we will serve you breakfast and dinner. You may also use this area at any time of day to chat, have something to drink, play board games, etc.</p>\n<p>In the past, this room was the wood-burning oven of the estate and was also used as a shed to store farming tools. The most noteworthy features of this area are the arched ceiling and doorways leading into the room. The mouth of the oven has been preserved, along with the old thick walls, which insulate the building, keeping it warm in the winter and cool in the summer.</p>",
+       "images": [
+        "/images/savall10.webp",
+        "/images/menjador1.webp"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "THE FIRST FLOOR",
+     "plan": "/images/platabaixa.webp",
+     "rooms": [
+      {
+       "title": "3. ES GRANER DE BLAT (THE WHEAT GRANARY)",
+       "html": "<p>A 44-square-meter double capacity apartment consisting of a bedroom, heating unit, fully equipped kitchen, living room, bathroom and satellite TV. One of the terraces, measuring 20 m2, offers the estate’s best view: from here you can see the whole countryside and the town, as well as the sunrise and sunset.</p>\n<p>Particularly worth mentioning on the inside are the spectacular views from each and every one of the windows, as well as the spacious rooms.</p>\n<p>The bed in the bedroom of this apartment is an old Pasqual family heirloom that has been passed down from generation to generation. In the past, this structure was used as a wheat granary, where the harvest of this grain was stored year round.</p>",
+       "images": [
+        "/images/blat4.webp",
+        "/images/blat2.webp",
+        "/images/blat3.webp",
+        "/images/blat1.webp"
+       ]
+      },
+      {
+       "title": "4. ES GRANER DE SA SIVADA (THE OAT GRANARY)",
+       "html": "<p>This is a quaint, cosy room measuring 24 m2, with a bathroom, heating unit, refrigerator, satellite TV and a large 20-square-meter terrace with magnificent views of the countryside and swimming pool.</p>\n<p>The room is decorated with antique furniture and lamps that have been handed down through the generations in the Duran family.</p>\n<p>In the past, this room was a granary which housed the oat harvest throughout the year.</p>",
+       "images": [
+        "/images/civada1.webp",
+        "/images/civada2.webp"
+       ]
+      },
+      {
+       "title": "5. ES GRANER DE S'ORDI (THE BARLEY GRANARY)",
+       "html": "<p>This is a large room measuring 32 m2 with a bathroom, heating unit, refrigerator, satellite TV and balcony window.</p>\n<p>What stands out most in this room is its connection to the flue of the kitchen chimney in Sa Casa.</p>\n<p>We have drawn on this peculiarity to make the headboard of the bed, giving the room a particularly original and warm feel.</p>",
+       "images": [
+        "/images/ordi1.webp",
+        "/images/ordi2.webp"
+       ]
+      },
+      {
+       "title": "6. ES SOSTRE (THE ATTIC)",
+       "html": "<p>This apartment features two double rooms with a total area of 61 m2 and 24 m2 of terrace, and includes a bathroom, heating unit, full kitchen, satellite TV and living room.</p>",
+       "images": [
+        "/images/sostre1.webp",
+        "/images/sostre2.webp",
+        "/images/sostre3.webp",
+        "/images/sostre4.webp"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "location": {
+   "title": "Location",
+   "sections": [
+    {
+     "title": "Getting to Sa Vall by car",
+     "html": "<p>The Sa Vall estate in Son Macià is located in the east of Majorca, some 50 km away from Palma, in a sunny area that boasts famous virgin coves along the coast, thousand-year-old caves and small farming villages. To get there from the Son Sant Joan Airport (in Palma), take the motorway towards Santanyí, and exit at the Manacor junction, following the signs towards Manacor. Along the way, you will pass through the towns of Algaida, Montuïri and Vilafranca, before you finally reach Manacor. Once you have arrived in Manacor, follow the signs towards Felanitx. Cross through the town on a long avenue, until you reach a small roundabout, roughly half way up the hill. Take the Felanitx  highway out of town. Continue along the Felanitx highway some 4 km until you come to the Son Macià road sign, on the left. Continue approximately 3 km along this winding narrow road through the rolling hills, and just before you arrive at the entrance sign to Son Macià, there will be a \"Sa Vall\" sign on the  right, which will lead you to the estate. If you come in February, you will be greeted by the blooming almond groves. If not, and regardless of when you come, the Pasqual-Duran family will be there to welcome you with the warm smiles and hospitality that Sa Vall has always been known for.</p>"
+    },
+    {
+     "title": "Getting to Sa Vall by train",
+     "html": "<p>From the Son Sant Joan Airport, take the bus into Palma and get off at the Plaça d’Espanya stop. You will see the Station Park (Parc de les Estacions, in Catalan) just at the edge of the roundabout. It is here where you will find the train that will take you to Manacor. Call us once you arrive in Manacor, and we will be delighted to come pick you up and take you to Sa Vall, which is only 6 km away. Schedule of trains running between Palma, Inca and Manacor: <a href=\"https://www.tib.org/\" target=\"_blank\" rel=\"noopener\">https://www.tib.org/</a></p>"
+    },
+    {
+     "title": "Other possibilities",
+     "html": "<p>We will also be happy to pick you up from the airport. It’s just a matter of planning ahead of time.</p>"
+    }
+   ]
+  },
+  "contact": {
+   "title": "Contact"
+  }
+ },
+ "de": {
+  "home": {
+   "title": "Home",
+   "intro": "<p>Sa Vall liegt an den Hängen um Son Macià, einem kleinem Ort, der nur 15 Minuten von den Stränden der Ostküste entfernt ist. Die rustikale Atmosphäre und der moderne Komfort sind hier zu einer harmonischen Kombination verknüpft und versprechen einen aussergewöhnlichen Urlaub. Sa Vall ist ein mallorquinischer Bauernhof aus dem 16. Jahrhundert, der sorgfältig und unter Berücksichtigung der traditionellen Architektur renoviert wurde, aber nicht auf den heutigen Komfort, wie grosszügige Apartments und Zimmer mit Heizung, TV, Bad, sowie Swimmingpool und Konferenzraum, verzichtet...</p>"
+  },
+  "plan": {
+   "title": "Grundriss",
+   "floors": [
+    {
+     "title": "ERDGESCHOSS",
+     "plan": "/images/plantapis.webp",
+     "rooms": [
+      {
+       "title": "1. SA BOAL I (THE STABLE I)",
+       "html": "<p>Apartment für zwei Personen, 40 m2, mit Schlafzimmer, komplett eingerichteter Küche, Wohnzimmer, Bad, Fernseher mit Satellitenanschluss und zwei Terrassen mit insgesamt 40 m2 Fläche, sowie Zentralheizung.</p>\n<p>Besonders erwähnenswert sind die Decke aus Eichenbalken und die naturbelassenen Steinmauern des ursprünglichen Gebäudes, in dem ehemals die landwirtschaftlichen Nutztiere und das Tierfutter aufbewahrt wurden.</p>\n<p>Dieser Stalltrakt wird im Mallorquinischen boal genannt. Trotzdem ist es eines der elegantesten Apartments und vollständig mit antiken Möbeln der Familie ausgestattet; ausserdem hat man den kürzesten Weg zum Swimminpool.</p>",
+       "images": [
+        "/images/boali2.webp",
+        "/images/boali3.webp",
+        "/images/boali4.webp",
+        "/images/boali1.webp"
+       ]
+      },
+      {
+       "title": "2. SA BOAL II",
+       "html": "<p>Zweipersonenapartment von 40m2, ausgestattet mit Schlafzimmer, Heizung, Küche, Wohnzimmer, Bad, Fernseher mit Satellitenanschluss und zwei Terrassen mit zusammen 40 m2.</p>\n<p>Auch hier sind die Decke aus Eichenbalken und die Natursteinmauern des ursprünglichen Baus erhalten.</p>\n<p>Erwähnenswert ist die niedrige Deckenhöhe und die ehemals tragende Steinsäule, die dem Raum einen anheimelnden Character verleihen. Wie Sa Boal I liegt es in nächster Nähe zum Swimminpool.</p>",
+       "images": [
+        "/images/boalii1.webp",
+        "/images/boalii4.webp",
+        "/images/boalii2.webp",
+        "/images/boalii3.webp"
+       ]
+      },
+      {
+       "title": "7. SA CASA (Das Haus)",
+       "html": "<p>Im Haupthaus befindet sich die Rezeption sowie die Wohnräume der Familie Pasqual-Duran. Hier stehen wir jederzeit zu Ihrer Verfügung.</p>",
+       "images": [
+        "/images/cuina.webp"
+       ]
+      },
+      {
+       "title": "8. SA PORXADA RODONA (Die runde Veranda)",
+       "html": "<p>Dieser 22 m2 grosse Raum dient als Speise- und Aufenthaltsraum unserer Gäste und ist mit Zentralheizung ausgestattet. Wenn Sie es wünschen, können Sie hier frühstücken, zu Abend essen, etwas trinken, gemütlich plauschen oder Gesellschaftsspiele spielen.</p>\n<p>In diesem Raum befand sich ehemals der Backofen und auch die landwirtschaftlichen Geräte wurden hier aufbewahrt. Bemerkenswert ist die halbrunde Gewölbedecke und die Rundbögen der Eingangstüren. Noch erhalten sind die Öffnung des Backofens und die dicken Natursteinmauern, die die Kälte im Winter und die Hitze im Sommer abhalten.</p>",
+       "images": [
+        "/images/savall10.webp",
+        "/images/menjador1.webp"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "OBERGESCHOSS",
+     "plan": "/images/platabaixa.webp",
+     "rooms": [
+      {
+       "title": "3. ES GRANER DE BLAT (Weizenspeicher)",
+       "html": "<p>Zweipersonenapartment mit 44m2, Schlafzimmer, Heizung, komplett eingerichteter Küche, Wohnzimmer, Bad, Fernseher mit Satellitenanschluss und einer 20 m2 grossen Terrasse mit dem schönsten Ausblick; man sieht die gesamte Umgebung, das Dorf, sowie den Sonnenaufgang und –untergang.</p>\n<p>Jedes Fenster im Inneren bietet einen besonderen Ausblick auf die Umgebung, die Räume sind grosszügig und das Bett im Schlafzimmer wird schon seit Generationen in der Familie Pasqual-Duran von den Eltern an die Kinder vererbt.</p>\n<p>Der gesamte Raum war einstmals der Kornspeicher, in dem der Jahresertrag an Weizen aufbewahrt wurde.</p>",
+       "images": [
+        "/images/blat4.webp",
+        "/images/blat2.webp",
+        "/images/blat3.webp",
+        "/images/blat1.webp"
+       ]
+      },
+      {
+       "title": "4. ES GRANER DE SA SIVADA (Haferspeicher)",
+       "html": "<p>Ein gemütliches, hübsches 24 m2 grosses Zimmer mit Bad, Heizung, Kühlschrank, Satellitenfernseher und einer 20 m2 grossen Terrasse mit beeindruckendem Blick auf die Landschaft und den Swimmingpool.</p>\n<p>Dekoriert wurde der Raum mit antiken Möbeln und Lampen aus der Familienerbe.</p>\n<p>Früher wurde der Raum zur Aufbewahrung der Haferernte benutzt.</p>",
+       "images": [
+        "/images/civada1.webp",
+        "/images/civada2.webp"
+       ]
+      },
+      {
+       "title": "5. ES GRANER DE S'ORDI (Gerstespeicher)",
+       "html": "<p>Ein 32 m2 grosser Raum mit Bad, Heizung, Kühlschrank, Fernseher mit Satellitenanschluss und einem kleinen Balkon.</p>\n<p>Der Kaminschacht aus der Küche führt durch dieses Zimmer und wir haben diesen Wandvorsprung als Kopfende des Bettes genutzt, was dem Raum Originalität und Gemütlichkeit verleiht.</p>",
+       "images": [
+        "/images/ordi1.webp",
+        "/images/ordi2.webp"
+       ]
+      },
+      {
+       "title": "6. ES SOSTRE (Dachboden)",
+       "html": "<p>Apartment mit zwei Doppelzimmern auf 61 m2 und einer 24 m2 grossen Terrasse, mit Bad, Heizung, komplett eingerichteter Küche, Wohnzimmer und Satellitenfernsehen.</p>",
+       "images": [
+        "/images/sostre1.webp",
+        "/images/sostre2.webp",
+        "/images/sostre3.webp",
+        "/images/sostre4.webp"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "location": {
+   "title": "Standort",
+   "sections": [
+    {
+     "title": "Wie kommt man mit dem Auto nach Sa Vall?",
+     "html": "<p>Das Anwesen Sa Vall in Son Macià liegt zwischen sonnigen Hügeln im Osten Mallorcas, ca.50 km von Palma entfernt; diese Gegend ist bekannt aufgrund der naturbelassenen Buchten, berühmten Tropfsteinhöhlen und ruhigen Bauerndörfer. Vom Flughafen Son Sant Joan (Palma de Mallorca) nehmen Sie die Autobahn Richtung Santanyí, und fahren an der Ausfahrt Richtung Manacor ab. Bevor Sie dort ankommen, fahren Sie durch folgende Ortschaften: Algaida, Montuiri, Vilafranca und endlich Manacor. In der »Perlenstadt« angekommen, nehmen Sie die Hauptstrasse Richtung Felanitx. Nach Verlassen der Ortschaft sind es noch ca. 4 km bis Sie dann nach links Richtung Son Macià abbiegen und auf eine kleinere und kurvenreiche Landstrasse gelangen, die sich zwischen sanften Hügeln schlängelt und der Sie weitere 3 km folgen. Kurz vor dem Ortseingang von Son Macià können sie rechts den Wegweiser nach Sa Vall sehen, der Sie zum Anwsen leitet. Falls Sie im Februar kommen, werden Sie von blühenden Mandelbäumen empfangen und falls nicht, heisst Sie auf jeden Fall die Familie Pasqual-Duran mit einem freundlichen Lächeln und der für sie charakteristischen Gastfreundlichkeit willkommen.</p>"
+    },
+    {
+     "title": "Wie kommt man mit dem Zug nach Sa Vall?",
+     "html": "<p>Vom Flughafen Son Sant Joan fahren Sie mit dem Bus (Linie 17) nach Palma und steigen an der Plaça d’Espanya aus. Dort nehmen Sie im Parc de les Estacions, fast direkt neben der Bushaltestelle, den Zug nach Manacor. Dort angekommen rufen Sie uns an und wir holen Sie ab. Sa Vall liegt nur 6 km von Manacor entfernt. Zugfahrplan Palma-Inca-Manacor: <a href=\"https://www.tib.org/\" target=\"_blank\" rel=\"noopener\">https://www.tib.org/</a></p>"
+    },
+    {
+     "title": "Weitere Ankunftsmöglichkeiten",
+     "html": "<p>Nach Absprache können wir Sie auch gerne vom Flughafen abholen.</p>"
+    }
+   ]
+  },
+  "contact": {
+   "title": "Kontakt"
+  }
+ },
+ "gallery": [
+  "/images/02-dsc0526.webp",
+  "/images/04-dsc0478.webp",
+  "/images/06-dsc0507.webp",
+  "/images/08-dsc0473.webp",
+  "/images/14-dsc0564.webp",
+  "/images/19-dsc0456.webp",
+  "/images/28-dsc0747.webp",
+  "/images/31-dsc0729.webp",
+  "/images/aeria1.webp",
+  "/images/aeria2.webp",
+  "/images/blat1.webp",
+  "/images/blat2.webp",
+  "/images/blat3.webp",
+  "/images/blat4.webp",
+  "/images/boali1.webp",
+  "/images/boali2.webp",
+  "/images/boali3.webp",
+  "/images/boali4.webp",
+  "/images/boalii1.webp",
+  "/images/boalii2.webp",
+  "/images/boalii3.webp",
+  "/images/boalii4.webp",
+  "/images/civada1.webp",
+  "/images/civada2.webp",
+  "/images/menjador1.webp",
+  "/images/menjador2.webp",
+  "/images/ordi1.webp",
+  "/images/ordi2.webp",
+  "/images/sacasa.webp",
+  "/images/savall2.webp",
+  "/images/savall6.webp",
+  "/images/savall9.webp",
+  "/images/savall10.webp",
+  "/images/sostre1.webp",
+  "/images/sostre2.webp",
+  "/images/sostre3.webp",
+  "/images/sostre4.webp"
+ ]
+}

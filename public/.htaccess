@@ -1,0 +1,74 @@
+# Configuració per a Apache
+
+ErrorDocument 404 /404.html
+Options -Indexes -MultiViews
+DirectoryIndex index.html
+
+# Configuració del formulari: mai accessible des de la web
+<Files "savall-form-config.php">
+  Require all denied
+</Files>
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Domini definitiu: forçar https://www.savalldesonmacia.com (no afecta adreces de proves)
+  RewriteCond %{HTTP_HOST} ^(www\.)?savalldesonmacia\.com$ [NC]
+  RewriteCond %{HTTPS} off
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https
+  RewriteRule ^ https://www.savalldesonmacia.com%{REQUEST_URI} [L,R=301]
+  RewriteCond %{HTTP_HOST} ^savalldesonmacia\.com$ [NC]
+  RewriteRule ^ https://www.savalldesonmacia.com%{REQUEST_URI} [L,R=301]
+
+  # Restes del WordPress antic (estava infectat): bloquejats
+  RewriteRule ^(wp-admin|wp-login\.php|xmlrpc\.php|wp-json|wp-content|wp-includes)(/|$) - [F,L]
+
+  # Portada: idioma segons el navegador (català per defecte)
+  RewriteCond %{HTTP:Accept-Language} ^(es|en|de) [NC]
+  RewriteRule ^$ /%1/ [L,R=302]
+  RewriteRule ^$ /ca/ [L,R=302]
+
+  # Adreces de la web antiga
+  RewriteRule ^pagina-exemple/?$ /ca/ [L,R=301]
+  RewriteRule ^galeria/?$ /ca/galeria/ [L,R=301]
+  RewriteRule ^216-2/?$ /ca/com-arribar/ [L,R=301]
+  RewriteRule ^contacte/?$ /ca/contacte/ [L,R=301]
+  RewriteRule ^planol-2/?$ /ca/planol/ [L,R=301]
+  RewriteRule ^inicio/?$ /es/ [L,R=301]
+  RewriteRule ^galeria-cast/?$ /es/galeria/ [L,R=301]
+  RewriteRule ^localizacion/?$ /es/como-llegar/ [L,R=301]
+  RewriteRule ^contacto/?$ /es/contacto/ [L,R=301]
+  RewriteRule ^plano/?$ /es/plano/ [L,R=301]
+  RewriteRule ^home/?$ /en/ [L,R=301]
+  RewriteRule ^gallery/?$ /en/gallery/ [L,R=301]
+  RewriteRule ^location/?$ /en/location/ [L,R=301]
+  RewriteRule ^contact/?$ /en/contact/ [L,R=301]
+  RewriteRule ^plan/?$ /en/plan/ [L,R=301]
+  RewriteRule ^home-2/?$ /de/ [L,R=301]
+  RewriteRule ^galerie/?$ /de/galerie/ [L,R=301]
+  RewriteRule ^standort/?$ /de/anfahrt/ [L,R=301]
+  RewriteRule ^kontakt/?$ /de/kontakt/ [L,R=301]
+  RewriteRule ^grundriss/?$ /de/grundriss/ [L,R=301]
+  RewriteRule ^(antic|wp)(/|$) /ca/ [L,R=301]
+</IfModule>
+
+<IfModule mod_headers.c>
+  <If "%{HTTPS} == 'on' && %{HTTP_HOST} == 'www.savalldesonmacia.com'">
+    Header always set Strict-Transport-Security "max-age=31536000"
+  </If>
+  <If "%{HTTP_HOST} != 'www.savalldesonmacia.com' && %{HTTP_HOST} != 'savalldesonmacia.com'">
+    Header always set X-Robots-Tag "noindex, nofollow"
+  </If>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/webp "access plus 1 month"
+  ExpiresByType video/mp4 "access plus 1 month"
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+</IfModule>

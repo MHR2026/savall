@@ -1,0 +1,33 @@
+@import "tailwindcss";
+@import "@fontsource/pt-serif/latin-400.css";
+@import "@fontsource/pt-serif/latin-700.css";
+@import "@fontsource/pt-serif/latin-400-italic.css";
+@import "@fontsource/inter/latin-400.css";
+@import "@fontsource/inter/latin-600.css";
+
+/* Colores de la web original: oliva, caqui y crema */
+@theme {
+  --font-serif: "PT Serif", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --color-olive: #666633;
+  --color-olive-dark: #4a4a24;
+  --color-khaki: #999966;
+  --color-gold: #baaf39;
+  --color-cream: #f8f5ec;
+  --color-sand: #efe9d8;
+  --color-line: #e2dbc6;
+  --color-ink: #2d2a20;
+}
+
+html { scroll-behavior: smooth; }
+body { @apply bg-cream text-ink font-sans antialiased; }
+h1, h2, h3 { @apply font-serif; }
+
+/* Texto que viene de la web antigua */
+.rich p { @apply mb-4 leading-relaxed text-ink/85; }
+.rich a { @apply text-olive underline; overflow-wrap: anywhere; }
+.rich strong { @apply text-olive-dark; }
+.prose h2 { @apply mt-12 mb-4 text-2xl text-olive-dark; }
+.prose p, .prose li { @apply mb-4 leading-relaxed text-ink/80; }
+.prose a { @apply text-olive underline; }
+.prose { overflow-wrap: anywhere; }

@@ -1,0 +1,66 @@
+---
+import Base from '../../layouts/Base.astro';
+import Icon from '../../components/Icon.astro';
+import Gallery from '../../components/Gallery.astro';
+import content from '../../content/content.json';
+import { company, languages, url, useTranslations, type Lang } from '../../i18n/ui';
+
+export function getStaticPaths() {
+  return Object.keys(languages).map((lang) => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as Lang;
+const t = useTranslations(lang);
+const c = content[lang];
+// tres apartamentos (números 1 a 6 del plano) con más de una foto
+const rooms = c.plan.floors.flatMap((f) => f.rooms).filter((r) => /^[1-6]\./.test(r.title ?? '') && r.images.length > 1).slice(0, 3);
+---
+<Base lang={lang}>
+  <!-- Cabecera: animación del dibujo de la casa (vídeo de la web original) -->
+  <section class="bg-cream">
+    <video class="mx-auto block aspect-[1508/430] w-full max-w-6xl object-cover" src="/video/savall.mp4" poster="/images/video-poster.webp" autoplay muted loop playsinline aria-hidden="true"></video>
+    <div class="mx-auto max-w-6xl px-4 pb-2 pt-6 text-center">
+      <p class="text-xs font-semibold uppercase tracking-[0.25em] text-khaki">{t('tagline')}</p>
+      <h1 class="mt-2 text-4xl text-olive-dark sm:text-6xl">{company.name}</h1>
+    </div>
+  </section>
+
+  <!-- Presentación -->
+  <section class="mx-auto grid max-w-6xl items-center gap-12 px-4 py-16 lg:grid-cols-[1.1fr_1fr]">
+    <div>
+      <div class="rich text-lg" set:html={c.home.intro} />
+      <p class="mt-2 text-sm font-semibold text-olive">{t('home.features')}</p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href={url(lang, 'contact')} class="rounded-full bg-olive px-6 py-3 font-semibold text-white hover:bg-olive-dark">{t('cta.book')}</a>
+        <a href={url(lang, 'plan')} class="rounded-full border border-olive px-6 py-3 font-semibold text-olive hover:bg-olive hover:text-white">{t('cta.rooms')}</a>
+      </div>
+    </div>
+    <img src="/images/06-dsc0507-b.webp" alt={company.name} class="w-full rounded-2xl object-cover shadow-lg" />
+  </section>
+
+  <!-- Apartamentos -->
+  <section class="bg-sand">
+    <div class="mx-auto max-w-6xl px-4 py-16">
+      <h2 class="text-3xl text-olive-dark sm:text-4xl">{t('home.rooms.title')}</h2>
+      <p class="mt-3 max-w-2xl text-lg text-ink/75">{t('home.rooms.text')}</p>
+      <div class="mt-10 grid gap-6 md:grid-cols-3">
+        {rooms.map((r) => (
+          <a href={url(lang, 'plan')} class="group overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-line">
+            <img src={r.images[1] ?? r.images[0]} alt={r.title ?? ''} loading="lazy" class="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-105" />
+            <div class="p-5">
+              <h3 class="flex items-center gap-2 text-xl text-olive-dark"><Icon name="bed" class="h-5 w-5 text-khaki" />{(r.title ?? '').replace(/^\d+\.\s*/, '')}</h3>
+            </div>
+          </a>
+        ))}
+      </div>
+      <a href={url(lang, 'plan')} class="mt-8 inline-block font-semibold text-olive underline">{t('cta.rooms')} →</a>
+    </div>
+  </section>
+
+  <!-- Fotos -->
+  <section class="mx-auto max-w-6xl px-4 pt-16">
+    <h2 class="text-3xl text-olive-dark sm:text-4xl">{t('home.gallery.title')}</h2>
+    <div class="mt-8"><Gallery lang={lang} images={content.gallery.slice(0, 8)} alt={company.name} /></div>
+    <a href={url(lang, 'gallery')} class="mt-6 inline-block font-semibold text-olive underline">{t('nav.gallery')} →</a>
+  </section>
+</Base>

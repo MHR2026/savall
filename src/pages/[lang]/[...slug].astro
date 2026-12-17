@@ -1,0 +1,135 @@
+---
+// Páginas interiores. El nombre cambia según el idioma (src/i18n/ui.ts → routes).
+import Base from '../../layouts/Base.astro';
+import Icon from '../../components/Icon.astro';
+import Gallery from '../../components/Gallery.astro';
+import MapBox from '../../components/MapBox.astro';
+import content from '../../content/content.json';
+import { legal } from '../../content/legal';
+import { company, languages, routes, url, useTranslations, type Lang, type Page } from '../../i18n/ui';
+
+export function getStaticPaths() {
+  const pages: Page[] = ['plan', 'gallery', 'location', 'contact', 'legal'];
+  return (Object.keys(languages) as Lang[]).flatMap((lang) => [
+    ...pages.map((page) => ({ params: { lang, slug: routes[lang][page].replace(/\/$/, '') }, props: { page } })),
+    // página de agradecimiento del formulario (la usa public/api/contacto.php)
+    { params: { lang, slug: `${routes[lang].contact}gracies` }, props: { page: 'thanks' } },
+  ]);
+}
+
+const lang = Astro.params.lang as Lang;
+const { page } = Astro.props as { page: Page | 'thanks' };
+const t = useTranslations(lang);
+const c = content[lang];
+const icons = ['car', 'train', 'plane'];
+const input = 'mt-1 w-full rounded-lg border border-line bg-white px-4 py-3 font-normal focus:border-olive focus:outline-none focus:ring-2 focus:ring-olive/20';
+const titles: Record<Page | 'thanks', string> = {
+  thanks: t('thanks.title'), home: '', plan: c.plan.title, gallery: t('nav.gallery'), location: c.location.title, contact: t('contact.title'), legal: t('legal.title'),
+};
+---
+<Base lang={lang} page={page === 'thanks' ? 'contact' : page} title={titles[page]} noindex={page === 'thanks'}>
+  <section class="mx-auto max-w-6xl px-4 pt-14">
+    <h1 class="text-4xl text-olive-dark sm:text-5xl">{titles[page]}</h1>
+  </section>
+
+  {page === 'plan' && (
+    <section class="mx-auto max-w-6xl px-4">
+      <p class="mt-4 max-w-3xl text-lg text-ink/75">{t('plan.intro')}</p>
+      {c.plan.floors.map((floor) => (
+        <div class="mt-14">
+          <h2 class="text-3xl text-olive-dark">{floor.title}</h2>
+          {floor.plan && <a href={floor.plan} class="mt-6 block overflow-hidden rounded-2xl bg-white p-3 ring-1 ring-line"><img src={floor.plan} alt={`${t('plan.floorplan')} — ${floor.title}`} loading="lazy" class="w-full" /></a>}
+          <div class="mt-8 space-y-12">
+            {floor.rooms.map((room) => (
+              <article class="grid gap-6 rounded-2xl bg-white p-6 shadow-sm ring-1 ring-line lg:grid-cols-[1fr_1.1fr]">
+                <div>
+                  <h3 class="flex items-start gap-2 text-2xl text-olive-dark"><Icon name="bed" class="mt-1 h-6 w-6 shrink-0 text-khaki" />{room.title}</h3>
+                  <div class="rich mt-4" set:html={room.html} />
+                </div>
+                {room.images.length > 0 && <Gallery lang={lang} images={room.images} alt={room.title ?? company.name} cols={2} />}
+              </article>
+            ))}
+          </div>
+        </div>
+      ))}
+      <div class="mt-14 rounded-2xl bg-olive p-8 text-white sm:flex sm:items-center sm:justify-between">
+        <p class="font-serif text-2xl">{t('cta.book')}</p>
+        <a href={url(lang, 'contact')} class="mt-4 inline-block rounded-full bg-white px-6 py-3 font-semibold text-olive sm:mt-0">{t('nav.contact')} →</a>
+      </div>
+    </section>
+  )}
+
+  {page === 'gallery' && (
+    <section class="mx-auto max-w-6xl px-4">
+      <p class="mt-3 text-ink/60">{t('gallery.hint')}</p>
+      <div class="mt-8"><Gallery lang={lang} images={content.gallery} alt={company.name} /></div>
+    </section>
+  )}
+
+  {page === 'location' && (
+    <section class="mx-auto grid max-w-6xl gap-10 px-4 pt-8 lg:grid-cols-[1.2fr_1fr]">
+      <div class="space-y-6">
+        {c.location.sections.map((s, i) => (
+          <article class="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-line">
+            <h2 class="flex items-center gap-3 text-2xl text-olive-dark"><Icon name={icons[i] ?? 'pin'} class="h-6 w-6 text-khaki" />{s.title}</h2>
+            <div class="rich mt-4" set:html={s.html} />
+          </article>
+        ))}
+      </div>
+      <div class="lg:sticky lg:top-28 lg:self-start"><MapBox lang={lang} /></div>
+    </section>
+  )}
+
+  {page === 'contact' && (
+    <section class="mx-auto grid max-w-6xl gap-12 px-4 pt-6 lg:grid-cols-[1fr_1.2fr]">
+      <div>
+        <p class="text-lg text-ink/75">{t('contact.text')}</p>
+        <div class="mt-8 flex items-center gap-5">
+          <img src="/images/familia.webp" alt={company.family} width="300" height="300" class="h-28 w-28 rounded-full object-cover ring-4 ring-white" />
+          <div>
+            <p class="font-serif text-xl text-olive-dark">{company.family}</p>
+            <p class="italic text-ink/70">{company.owners}</p>
+          </div>
+        </div>
+        <dl class="mt-8 space-y-4">
+          <div class="flex gap-3"><Icon name="pin" class="h-6 w-6 shrink-0 text-khaki" /><dd>{company.address.map((l) => <>{l}<br /></>)}</dd></div>
+          <div class="flex gap-3"><Icon name="phone" class="h-6 w-6 shrink-0 text-khaki" /><dd>{t('contact.phone')}: <a class="font-semibold hover:text-olive" href={company.phone.href}>{company.phone.label}</a><br />{t('contact.mobile')}: <a class="font-semibold hover:text-olive" href={company.mobile.href}>{company.mobile.label}</a></dd></div>
+          <div class="flex gap-3"><Icon name="mail" class="h-6 w-6 shrink-0 text-khaki" /><dd><a class="break-all hover:text-olive" href={`mailto:${company.email}`}>{company.email}</a></dd></div>
+        </dl>
+      </div>
+      <div id="formulario" class="scroll-mt-28 rounded-2xl bg-white p-6 shadow-sm ring-1 ring-line sm:p-10">
+        <p id="form-error" hidden class="mb-6 rounded-lg bg-red-50 px-4 py-3 text-sm text-red-700">{t('form.error')} <a class="underline" href={`mailto:${company.email}`}>{company.email}</a></p>
+        <form action="/api/contacto.php" method="post" class="grid gap-5 sm:grid-cols-2">
+          <input type="hidden" name="lang" value={lang} />
+          <div class="hidden" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off" /></label></div>
+          <label class="block text-sm font-semibold">{t('form.name')} *<input class={input} name="name" required autocomplete="name" /></label>
+          <label class="block text-sm font-semibold">{t('form.email')} *<input class={input} name="email" type="email" required autocomplete="email" /></label>
+          <label class="block text-sm font-semibold">{t('form.phone')}<input class={input} name="phone" type="tel" autocomplete="tel" /></label>
+          <label class="block text-sm font-semibold">{t('form.guests')}<input class={input} name="guests" type="number" min="1" max="30" /></label>
+          <label class="block text-sm font-semibold">{t('form.arrival')}<input class={input} name="arrival" type="date" /></label>
+          <label class="block text-sm font-semibold">{t('form.departure')}<input class={input} name="departure" type="date" /></label>
+          <label class="block text-sm font-semibold sm:col-span-2">{t('form.message')} *<textarea class={input} name="message" rows="5" required></textarea></label>
+          <label class="flex items-start gap-3 text-sm sm:col-span-2">
+            <input type="checkbox" name="consent" value="1" required class="mt-1 accent-[var(--color-olive)]" />
+            <span>{t('form.consent')} <a href={url(lang, 'legal')} target="_blank" class="underline">{t('form.privacy')}</a>.</span>
+          </label>
+          <button type="submit" class="rounded-full bg-olive px-7 py-3 font-semibold text-white hover:bg-olive-dark sm:col-span-2 sm:justify-self-start">{t('form.send')}</button>
+        </form>
+      </div>
+      <script>
+        if (new URLSearchParams(location.search).has('error')) document.getElementById('form-error')!.hidden = false;
+      </script>
+    </section>
+  )}
+
+  {page === 'thanks' && (
+    <section class="mx-auto max-w-6xl px-4">
+      <p class="mt-4 text-lg text-ink/75">{t('thanks.text')}</p>
+      <a href={url(lang, 'home')} class="mt-8 inline-block rounded-full bg-olive px-7 py-3 font-semibold text-white">{t('thanks.back')}</a>
+    </section>
+  )}
+
+  {page === 'legal' && (
+    <article class="prose mx-auto max-w-3xl px-4" set:html={legal[lang]} />
+  )}
+</Base>

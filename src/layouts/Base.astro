@@ -1,0 +1,99 @@
+---
+import '../styles/global.css';
+import Icon from '../components/Icon.astro';
+import { company, languages, routes, url, useTranslations, type Lang, type Page } from '../i18n/ui';
+
+interface Props { lang: Lang; page?: Page; title?: string; description?: string; noindex?: boolean }
+const { lang, page = 'home', title, description, noindex = false } = Astro.props;
+const t = useTranslations(lang);
+const site = 'https://www.savalldesonmacia.com';
+const pageTitle = title ? `${title} · ${company.name}` : `${company.name} · ${t('tagline')}`;
+const pageDescription = description ?? t('meta.description');
+const nav: [Page, string][] = [
+  ['plan', t('nav.plan')],
+  ['gallery', t('nav.gallery')],
+  ['location', t('nav.location')],
+  ['contact', t('nav.contact')],
+];
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'LodgingBusiness',
+  name: company.name,
+  url: `${site}/${lang}/`,
+  image: `${site}/images/06-dsc0507-b.webp`,
+  email: company.email,
+  telephone: ['+34971554279', '+34676855122'],
+  address: { '@type': 'PostalAddress', streetAddress: company.address[0], postalCode: '07509', addressLocality: 'Son Macià', addressRegion: 'Illes Balears', addressCountry: 'ES' },
+  amenityFeature: [{ '@type': 'LocationFeatureSpecification', name: 'Piscina', value: true }],
+};
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="theme-color" content="#666633" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    {noindex ? <meta name="robots" content="noindex" /> : <>
+      <link rel="canonical" href={`${site}${url(lang, page)}`} />
+      {(Object.keys(languages) as Lang[]).map((l) => <link rel="alternate" hreflang={l} href={`${site}${url(l, page)}`} />)}
+      <link rel="alternate" hreflang="x-default" href={`${site}${url('ca', page)}`} />
+    </>}
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:image" content={`${site}/images/06-dsc0507-b.webp`} />
+    <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+  </head>
+  <body>
+    <header class="sticky top-0 z-40 border-b border-line bg-cream/95 backdrop-blur">
+      <div class="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3">
+        <a href={url(lang, 'home')} class="leading-none">
+          <span class="block font-serif text-xl text-olive-dark sm:text-2xl">Sa Vall</span>
+          <span class="block text-[0.65rem] font-semibold uppercase tracking-[0.25em] text-khaki">de Son Macià</span>
+        </a>
+        <nav class="flex items-center gap-5 text-sm font-semibold">
+          {nav.map(([p, label]) => (
+            <a href={url(lang, p)} class:list={['hidden lg:inline hover:text-olive', page === p ? 'text-olive' : 'text-ink/75']}>{label}</a>
+          ))}
+          <details class="relative">
+            <summary class="cursor-pointer list-none rounded px-2 py-1 text-xs uppercase text-ink/70 hover:text-olive">{lang} ▾</summary>
+            <ul class="absolute right-0 mt-2 w-36 rounded-lg bg-white py-1 shadow-lg ring-1 ring-line">
+              {(Object.entries(languages) as [Lang, string][]).map(([l, name]) => (
+                <li><a href={url(l, page)} hreflang={l} class:list={['block px-4 py-2 hover:bg-sand', l === lang && 'text-olive']}>{name}</a></li>
+              ))}
+            </ul>
+          </details>
+          <a href={url(lang, 'contact')} class="rounded-full bg-olive px-4 py-2 text-white hover:bg-olive-dark"><span class="hidden sm:inline">{t('cta.book')}</span><span class="sm:hidden">{t('nav.contact')}</span></a>
+        </nav>
+      </div>
+      <nav class="flex gap-5 overflow-x-auto border-t border-line px-4 py-2 text-sm font-semibold lg:hidden">
+        {nav.map(([p, label]) => <a href={url(lang, p)} class:list={['shrink-0', page === p ? 'text-olive' : 'text-ink/75']}>{label}</a>)}
+      </nav>
+    </header>
+
+    <main><slot /></main>
+
+    <footer class="mt-20 bg-olive-dark text-white/80">
+      <div class="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:grid-cols-3">
+        <div>
+          <p class="font-serif text-2xl text-white">{company.name}</p>
+          <p class="mt-2 text-sm">{t('tagline')}</p>
+        </div>
+        <div class="space-y-1 text-sm">
+          <p class="font-semibold text-white">{company.family}</p>
+          {company.address.map((l) => <p>{l}</p>)}
+        </div>
+        <div class="space-y-1 text-sm">
+          <p>{t('contact.phone')}: <a class="hover:text-white" href={company.phone.href}>{company.phone.label}</a></p>
+          <p>{t('contact.mobile')}: <a class="hover:text-white" href={company.mobile.href}>{company.mobile.label}</a></p>
+          <p><a class="break-all hover:text-white" href={`mailto:${company.email}`}>{company.email}</a></p>
+          <p class="pt-3"><a class="underline hover:text-white" href={url(lang, 'legal')}>{t('footer.legal')}</a></p>
+        </div>
+      </div>
+      <div class="border-t border-white/10 py-5 text-center text-xs text-white/50">© {new Date().getFullYear()} {company.name}</div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,34 @@
+---
+// Rejilla de fotos con visor ampliado (dialog). `cols` ajusta el número de columnas en pantalla grande.
+import { useTranslations, type Lang } from '../i18n/ui';
+interface Props { lang: Lang; images: string[]; alt: string; cols?: 2 | 3 | 4 }
+const { lang, images, alt, cols = 4 } = Astro.props;
+const t = useTranslations(lang);
+const grid = { 2: 'sm:grid-cols-2', 3: 'sm:grid-cols-3', 4: 'sm:grid-cols-3 lg:grid-cols-4' }[cols];
+---
+<div class={`grid grid-cols-2 gap-3 ${grid}`}>
+  {images.map((src, i) => (
+    <a href={src} data-lightbox class="group block overflow-hidden rounded-xl bg-sand">
+      <img src={src} alt={`${alt} — ${i + 1}`} loading="lazy" decoding="async" class="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-105" />
+    </a>
+  ))}
+</div>
+<dialog class="lightbox m-auto max-h-[92vh] max-w-[92vw] bg-transparent p-0 backdrop:bg-black/85">
+  <img src="" alt="" class="max-h-[88vh] max-w-[92vw] rounded-lg object-contain" />
+  <form method="dialog"><button class="absolute top-2 right-2 flex h-10 w-10 items-center justify-center rounded-full bg-white text-xl text-olive-dark shadow" aria-label={t('gallery.close')}>×</button></form>
+</dialog>
+<script>
+  document.querySelectorAll<HTMLDialogElement>('dialog.lightbox').forEach((dialog) => {
+    const grid = dialog.previousElementSibling!;
+    grid.querySelectorAll<HTMLAnchorElement>('[data-lightbox]').forEach((a) => {
+      a.addEventListener('click', (e) => {
+        e.preventDefault();
+        const img = dialog.querySelector('img')!;
+        img.src = a.href;
+        img.alt = a.querySelector('img')?.alt ?? '';
+        dialog.showModal();
+      });
+    });
+    dialog.addEventListener('click', (e) => { if (e.target === dialog) dialog.close(); });
+  });
+</script>
